@@ -200,7 +200,7 @@ def test_internal_sense_carries_mental_marker():
     assert t["op"] == "🫶🧠🗯" and t["mental_marker"] == "🧠🗯" and t["marker_cue"] == "no_memory_cue"
     _, loops, _ = X("Beat until stiff, as before.")
     t = loops[0]["sense_tests"][0]
-    assert t["op"] == "🫶💭" and t["marker_cue"] == "as before"
+    assert t["op"] == "🫶🧠💭" and t["marker_cue"] == "as before"
     _, loops, _ = X("Remember to feel the dough.")
     assert all(x for x in loops)   # parses; any internal link has its marker
     for lp in loops:

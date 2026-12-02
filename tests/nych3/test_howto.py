@@ -12,7 +12,7 @@ def test_ranges_and_markers():
     r = rules.ranges("Gather two or three references, then wait 2-3 days.")
     assert [(x["min"], x["max"], x["unit"]) for x in r] == [(2, 3, "references"), (2, 3, "days")]
     assert rules.ranges("Call 1-800 now") == [] and rules.ranges("since 2019-2024 rules") == []
-    assert rules.modality("remember", "Remember your PIN", "")[0] == "💭"
+    assert rules.modality("remember", "Remember your PIN", "")[0] == "🧠💭"
     assert rules.modality("decide", "Decide which unit fits", "")[0] == "🧠🗯"          # internal sense default
     assert rules.modality("keep", "Keep in mind the fee", "")[0] == "🧠🗯"
     assert rules.modality("make", "Make sure the lease is signed", "VERIFY_STATE", "sure the lease is signed")[0] == "🧠🗯"
@@ -37,7 +37,7 @@ def test_howto_ingest_incremental(tmp_path):
     dbp = tmp_path / "t.kuzu"
     rows = [_row(1, "howto.rental", "gather", "two or three references", "🙌", rng=[{"min": 2, "max": 3, "unit": "references"}]),
             _row(2, "howto.rental", "decide", "which apartment fits", "🧠🗯"),
-            _row(3, "howto.digital_life", "remember", "your recovery codes", "💭")]
+            _row(3, "howto.digital_life", "remember", "your recovery codes", "🧠💭")]
     _export(tmp_path, rows)
     st = ingest(dbp, tmp_path)
     assert st["new_loops"] == 3 and st["new_source_refs"] == 3
@@ -46,7 +46,7 @@ def test_howto_ingest_incremental(tmp_path):
                  "l.modality_cell AS m, l.techniques AS t, l.domain AS d")
     assert all(r["s"] == "candidate" and r["e"] == "PROVISIONAL" for r in loops)
     cells = {r["m"] for r in loops}
-    assert {"decide,🧠🗯 ; verify,👀²", "remember,💭 ; verify,👀²", "gather,🙌 ; verify,👀²"} == cells
+    assert {"decide,🧠🗯 ; verify,👀²", "remember,🧠💭 ; verify,👀²", "gather,🙌 ; verify,👀²"} == cells
     rent = [json.loads(r["t"])[0] for r in loops if r["m"].startswith("gather")][0]
     assert rent["amount_ranges"][0]["min"] == 2 and rent["amount_ranges"][0]["max"] == 3
     db.close()

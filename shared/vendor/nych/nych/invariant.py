@@ -70,17 +70,16 @@ _CONTROL_KEYWORDS: dict[str, ControlOperator] = {
 
 # Mapping of modality emoji symbols to operators per canonical rule set
 _MODALITY_EMOJI_MAP: dict[str, Modality] = {
+    "🫶": Modality.KI,
+    "🙌": Modality.KE,
     "👀": Modality.VE,
     "👁️": Modality.VI,
-    "👂": Modality.AE,
-    "👂🏼": Modality.AE,
-    "💪": Modality.KE,
-    "💪🏼": Modality.KE,
+    "👂": Modality.AI,
+    "👂👂": Modality.AE,
+    "🧠💭": Modality.REM,
+    "🧠🗯": Modality.IMG,
     "👃": Modality.SME,
     "👅": Modality.TAS,
-    "🧠": Modality.MEN,
-    "🗯️": Modality.IMG,
-    "💭": Modality.REM,
 }
 
 _PERSON_PRONOUNS: dict[str, str] = {
@@ -185,8 +184,11 @@ def _extract_modality_operators(text: str) -> tuple[Modality, list[str]]:
     found_operators = []
     found_modality = Modality.LANGUAGE
     
-    for emoji, modality in _MODALITY_EMOJI_MAP.items():
-        if emoji in text:
+    # Longest match first, consuming matches, so 👂👂 is not also read as 👂.
+    rest = text
+    for emoji, modality in sorted(_MODALITY_EMOJI_MAP.items(), key=lambda kv: -len(kv[0])):
+        if emoji in rest:
+            rest = rest.replace(emoji, " ")
             found_operators.append(modality.value)
             if found_modality == Modality.LANGUAGE:
                 found_modality = modality

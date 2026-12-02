@@ -4,7 +4,7 @@ Domains: howto.{tech_phone, ai_tools, social_creator, rental, marketplace, shopp
 - Instance loops TL-HT-<hash>, deduped by (domain, verb, normalized object); repeat_count = occurrences; each occurrence is a
   SourceRef "HT:<id>" (URL, retrieval date, section | step, quote <= 25 source tokens + '…' markers; no article text).
 - Operate/verify/exit: modality cell "<verb>,<m> ; verify,👀²" where m is 🙌 (operate), 👀² (look), 👂👂 (listen),
-  🧠🗯 (default for internal senses: decide/consider/plan/make sure ...) or 💭 ONLY for explicit recall cues
+  🧠🗯 (default for internal senses: decide/consider/plan/make sure ...) or 🧠💭 ONLY for explicit recall cues
   (remember, recall, as before, as last time).
 - Exit gate: if the action maps to a tech.ui canonical action already in the store, the instance uses that canonical gate
   G-UI-<ACTION> and gets INSTANCE_OF -> TL-UI-<ACTION> (no IN_DOMAIN tech.ui edge is added, so no new DOMAIN_LINK is built); otherwise a per-modality gate G-HT-<M>.
@@ -26,10 +26,10 @@ from .tech_ui import open_limited, ensure_schema, norm_obj, locator_quality
 EXPORT = SHARED / "data" / "howto"
 SRC = "harvest job B: everyday how-to pages (FTC, CFPB, usa.gov, CISA, platform help/guide pages; see tools/howto_harvest/sources.py)"
 REVIEW = {"review_status": "provisional_unreviewed", "spot_check": "see REVIEW/howto_spotcheck_20.csv (agent-graded, pending human review)"}
-OPS = {"🙌": "OP-KE", "👀²": "OP-VE", "👂👂": "OP-AE", "🧠🗯": "OP-IMG", "💭": "OP-MEM"}
+OPS = {"🙌": "OP-KE", "👀²": "OP-VE", "👂👂": "OP-AE", "🧠🗯": "OP-IMG", "🧠💭": "OP-MEM"}
 GATES = {"🙌": "step_effect_observed(👀² verify)", "👀²": "observation_recorded", "👂👂": "sound_or_message_heard",
-         "🧠🗯": "decision_or_judgement_made(self-report; internal)", "💭": "recalled_item_available"}
-GNAME = {"🙌": "OPERATE", "👀²": "LOOK", "👂👂": "LISTEN", "🧠🗯": "INTERNAL", "💭": "RECALL"}
+         "🧠🗯": "decision_or_judgement_made(self-report; internal)", "🧠💭": "recalled_item_available"}
+GNAME = {"🙌": "OPERATE", "👀²": "LOOK", "👂👂": "LISTEN", "🧠🗯": "INTERNAL", "🧠💭": "RECALL"}
 
 
 def group_key(a):

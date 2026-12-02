@@ -12,7 +12,8 @@ from __future__ import annotations
 
 PARTS = ("modality_operator", "actor", "action", "tool_or_object")
 MODALITY_IDS = {"OP-KI", "OP-KE", "OP-VE", "OP-VI", "OP-AI", "OP-AE", "OP-MEM", "OP-IMG", "OP-OLF", "OP-GUS"}
-MODALITY_SYMBOLS = ("🫶", "🙌", "👀", "👁", "👂", "💭", "🧠", "👃", "👅")
+# Canonical modality operators (owner-approved homogeneous set, 2026-12-01); longest forms first.
+MODALITY_SYMBOLS = ("🧠💭", "🧠🗯", "👂👂", "👁️", "🫶", "🙌", "👀", "👂", "👃", "👅")
 
 
 def _cell(v) -> str:

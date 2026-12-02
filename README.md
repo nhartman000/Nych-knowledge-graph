@@ -1,5 +1,5 @@
 # knowledge-graph
-A graph database (Kùzu 0.11.3) that is the shared store for the **NYCH 3.0 encoder** and **T.O.T.E. task loops**. A sentence is encoded by NYCH 3.0 (modality emojis 🫶 🙌 👀¹²³ 👁️ 👂 👂👂 💭 🧠🗯 👃 👅, actor, action, object, perspective/location), bound to a TOTE loop by exact structured lookup, checked by a gate (PASS / FAIL / INTERMEDIATE), given a permit if it passes, and recorded in a tamper-evident QSON audit file. A batch harvester fills the same store with candidate TOTE rows from public-domain instructional books, with ISBN + page provenance and the sentence text.
+A graph database (Kùzu 0.11.3) that is the shared store for the **NYCH 3.0 encoder** and **T.O.T.E. task loops**. A sentence is encoded by NYCH 3.0 (modality emojis 🫶 🙌 👀¹²³ 👁️ 👂 👂👂 🧠💭 🧠🗯 👃 👅, actor, action, object, perspective/location), bound to a TOTE loop by exact structured lookup, checked by a gate (PASS / FAIL / INTERMEDIATE), given a permit if it passes, and recorded in a tamper-evident QSON audit file. A batch harvester fills the same store with candidate TOTE rows from public-domain instructional books, with ISBN + page provenance and the sentence text.
 
 Organised with **Interpretable Context Methodology (ICM)**: https://arxiv.org/abs/2603.16021. Work moves through the numbered folders in `stages/`; each has `CONTEXT.md`, `references/`, `output/`; a person approves a stage by editing `output/GATE.md`.
 
@@ -52,7 +52,7 @@ LOOP 1  TL-H-adf1a0c0945a
   object   : sauce, ; tool: spoon,
   location : UNRESOLVED,
   exit gate: G-TL-H-adf1a0c0945a  [explicit]  until thick [explicit]  PASS->exit FAIL->repeat
-  exit     : 🫶💭 feel thick   (marker 💭, cue: exactly as last time)
+  exit     : 🫶🧠💭 feel thick   (marker 🧠💭, cue: exactly as last time)
   provenance: demo input (pasted by user) (no ISBN/page)
   graph: same structure not in store (new loop)
          same action: stir [cooking, 69x]; stir soup [cooking, 4x]; stir fork [cooking, 4x]; stir [cooking, 2x]; stir stock [cooking, 2x]

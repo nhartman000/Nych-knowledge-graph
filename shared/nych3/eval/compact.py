@@ -48,7 +48,7 @@ def parse_sentence(s: str) -> list[dict]:
     return [] if s in ("-", "") else [parse_loop(x) for x in s.split("||")]
 
 
-_GLYPHS = re.compile(r"(🙌|👀²|👀|👁️|👂|🫶|👃|👅|🗣️|🗣|🧠🗯|💭|🤲|✋|👂²)")
+_GLYPHS = re.compile(r"(🧠💭|🧠🗯|🙌|👀²|👀|👁️|👂|🫶|👃|👅|🗣️|🗣|🤲|✋|👂²)")
 
 
 def from_extracted(lp: dict) -> dict:

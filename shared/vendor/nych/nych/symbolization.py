@@ -58,8 +58,8 @@ _SYMBOL_TABLE: dict[str, dict[str, str]] = {
         "materials": "🧱",
         "tools": "🛠️",
         # Cognitive operators
-        "remember": "💭",
-        "imagine": "🗯️",
+        "remember": "🧠💭",
+        "imagine": "🧠🗯",
         "compare": "⚖️",
         "equal": "=",
         "not_equal": "≠",
@@ -72,7 +72,7 @@ _SYMBOL_TABLE: dict[str, dict[str, str]] = {
         "transform": "🔄",
         "action": "⚡",
         # Actions
-        "swing": "💪",
+        "swing": "🙌",
         "check": "✅",
         "observe": "👀",
         "visualize": "👁️",

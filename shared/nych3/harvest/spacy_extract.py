@@ -371,7 +371,7 @@ def sense_mentions(doc):
 
 
 def mental_marker(text: str, modreg: dict):
-    """-> (glyph, cue). Internal senses carry 💭 (remembered) when a memory cue is present, else 🧠🗯 (imagined)."""
+    """-> (glyph, cue). Internal senses carry 🧠💭 (remembered) when a memory cue is present, else 🧠🗯 (imagined)."""
     mm = modreg["mental_markers"]
     low = " " + text.lower() + " "
     cue = next((c for c in mm["memory_cues"] if re.search(r"\b" + re.escape(c) + r"\b", low)), None)

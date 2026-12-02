@@ -18,7 +18,7 @@ pass is required before numbers are quoted externally. Known judgment calls are 
 * action = lemma; objects = head lemmas incl. with-ingredients and tool; @ = head of a locative /
   directional PP (in the pan, into moulds, to the line); not manner/instrument PPs.
 * mod = set of modality glyphs on the loop (action channel + sense-test steps), default `🙌`.
-  Internal senses carry 🧠🗯 by default; 💭 only for explicit recall cues.
+  Internal senses carry 🧠🗯 by default; 🧠💭 only for explicit recall cues.
 * exit tier: `explicit` (until / for-duration), `implied` (bare duration, destination, result state,
   sense word), omitted = `inferred` (completion).
 * amt = object quantities as the harvester writes them (`2-3` for "two or three", `2 square`).
