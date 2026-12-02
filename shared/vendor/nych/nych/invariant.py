@@ -68,7 +68,11 @@ _CONTROL_KEYWORDS: dict[str, ControlOperator] = {
     "run": ControlOperator.OPERATE,
 }
 
-# Mapping of modality emoji symbols to operators per canonical rule set
+# Mapping of modality emoji symbols to operators per the canonical operator
+# set approved 2026-12-01 (mirrors Nych-knowledge-graph
+# _config/registries/modality.json, with memory = 🧠💭). Parsed longest match
+# first, so 👂👂 is AE (not two AI) and 🧠🗯 / 🧠💭 are IMG / REM. There is
+# deliberately no bare 🧠 entry: Modality.MEN has no canonical symbol.
 _MODALITY_EMOJI_MAP: dict[str, Modality] = {
     "🫶": Modality.KI,
     "🙌": Modality.KE,
@@ -81,6 +85,22 @@ _MODALITY_EMOJI_MAP: dict[str, Modality] = {
     "👃": Modality.SME,
     "👅": Modality.TAS,
 }
+
+_VARIATION_SELECTORS = ("\ufe0f", "\ufe0e")
+
+
+def _strip_vs(s: str) -> str:
+    for vs in _VARIATION_SELECTORS:
+        s = s.replace(vs, "")
+    return s
+
+
+# Variation-selector-free keys, longest first, for longest-match scanning.
+_MODALITY_SCAN: list[tuple[str, Modality]] = sorted(
+    ((_strip_vs(k), v) for k, v in _MODALITY_EMOJI_MAP.items()),
+    key=lambda kv: -len(kv[0]),
+)
+
 
 _PERSON_PRONOUNS: dict[str, str] = {
     "i": "first",
@@ -181,18 +201,25 @@ def _extract_modality_operators(text: str) -> tuple[Modality, list[str]]:
     
     Modality operators are invariant and remain unchanged through the pipeline.
     """
-    found_operators = []
+    found_operators: list[str] = []
     found_modality = Modality.LANGUAGE
-    
-    # Longest match first, consuming matches, so 👂👂 is not also read as 👂.
-    rest = text
-    for emoji, modality in sorted(_MODALITY_EMOJI_MAP.items(), key=lambda kv: -len(kv[0])):
-        if emoji in rest:
-            rest = rest.replace(emoji, " ")
-            found_operators.append(modality.value)
-            if found_modality == Modality.LANGUAGE:
-                found_modality = modality
-    
+
+    # Longest-match, left-to-right scan; variation selectors are ignored so
+    # "👁" / "👁️" and "🗯" / "🗯️" are treated alike.
+    bare = _strip_vs(text)
+    i = 0
+    while i < len(bare):
+        for emoji, modality in _MODALITY_SCAN:
+            if bare.startswith(emoji, i):
+                if modality.value not in found_operators:
+                    found_operators.append(modality.value)
+                if found_modality == Modality.LANGUAGE:
+                    found_modality = modality
+                i += len(emoji)
+                break
+        else:
+            i += 1
+
     return found_modality, found_operators
 
 

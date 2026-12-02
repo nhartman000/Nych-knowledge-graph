@@ -35,7 +35,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The file's contents are displayed in an application window/tab titled with the file name.",
@@ -133,7 +133,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "A folder with the entered name is listed in the current location.",
@@ -234,7 +234,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The item is no longer listed in its location (and appears in Trash/Recycle Bin/Bin where the platform has one).",
@@ -335,7 +335,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Trash/Recycle Bin shows no items.",
@@ -433,7 +433,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The item is listed in the destination and no longer in the source location.",
@@ -531,7 +531,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Paste becomes available and pasting reproduces the selection; the source is unchanged.",
@@ -633,7 +633,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The clipboard content appears at the target.",
@@ -735,7 +735,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The selection is removed from its location and is available to Paste.",
@@ -836,7 +836,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The uploaded file is listed in the destination folder with upload complete.",
@@ -934,7 +934,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The recipient is listed with the chosen access (or the link setting shows the chosen access).",
@@ -1032,7 +1032,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The title bar/status shows the document saved; reopening shows the changes.",
@@ -1134,7 +1134,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The print job appears in the print queue or the printer outputs the pages.",
@@ -1235,7 +1235,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "A screenshot image is saved (thumbnail/notification appears; file in Screenshots/Pictures).",
@@ -1337,7 +1337,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The most recent change is reverted.",
@@ -1438,7 +1438,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The undone change is re-applied.",
@@ -1539,7 +1539,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Matches are highlighted and a match count/next control shows (or 'no results').",
@@ -1640,7 +1640,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Text renders in the chosen font/size and the control shows the value.",
@@ -1738,7 +1738,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The word is replaced and no longer flagged.",
@@ -1836,7 +1836,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The text displays as a link and opening it targets the URL.",
@@ -1937,7 +1937,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The image appears in the document at the cursor.",
@@ -2035,7 +2035,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The comment appears in the margin/comment pane anchored to the selection.",
@@ -2133,7 +2133,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Spoken words appear as text in the field.",
@@ -2233,7 +2233,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "A new tab is shown and selected.",
@@ -2334,7 +2334,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The tab is no longer in the tab strip.",
@@ -2435,7 +2435,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The star is filled and the page is listed in bookmarks.",
@@ -2536,7 +2536,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "A window with the private-mode indicator opens.",
@@ -2637,7 +2637,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The browser reports data cleared; history/cache for the range is empty.",
@@ -2737,7 +2737,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "A dated list of visited pages is shown.",
@@ -2838,7 +2838,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Settings show the browser as default for web links.",
@@ -2936,7 +2936,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The extension icon/listing appears in the extensions menu.",
@@ -3034,7 +3034,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The toggle shows the chosen state.",
@@ -3132,7 +3132,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The Settings home is displayed.",
@@ -3234,7 +3234,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The network shows Connected and the Wi-Fi status icon appears.",
@@ -3332,7 +3332,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The device is listed as Connected/Paired.",
@@ -3430,7 +3430,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The toggle shows the new state and the airplane icon appears/disappears.",
@@ -3528,7 +3528,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "UI renders in dark colors and the setting shows Dark.",
@@ -3626,7 +3626,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Screen brightness changes and the slider shows the new level.",
@@ -3724,7 +3724,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The volume indicator shows the new level.",
@@ -3822,7 +3822,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The app's notification toggle shows Off.",
@@ -3920,7 +3920,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The DND/Focus indicator is shown.",
@@ -4018,7 +4018,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Settings list it as display language (may require sign-out/restart to apply).",
@@ -4116,7 +4116,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The clock shows the expected time/zone.",
@@ -4214,7 +4214,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Update status shows up to date or an install/restart pending.",
@@ -4312,7 +4312,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The device shuts down and boots back to the lock/sign-in screen.",
@@ -4410,7 +4410,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The app shows Open/Installed and appears in the app list.",
@@ -4508,7 +4508,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The app no longer appears in the app list.",
@@ -4606,7 +4606,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The app no longer appears among running apps.",
@@ -4704,7 +4704,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The backup shows a completion time of now.",
@@ -4802,7 +4802,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The saver indicator shows On.",
@@ -4900,7 +4900,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The account name/avatar is shown as signed in.",
@@ -4998,7 +4998,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The sign-in prompt is shown and the avatar is gone.",
@@ -5096,7 +5096,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The service confirms the password changed (and may sign out other sessions).",
@@ -5194,7 +5194,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Sign-in with the new password succeeds.",
@@ -5292,7 +5292,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Security settings show 2-Step Verification On.",
@@ -5390,7 +5390,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The prompt closes and the next step/sign-in completes.",
@@ -5488,7 +5488,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The service shows the new account signed in or a verification email/code sent.",
@@ -5586,7 +5586,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The active avatar/email shows the chosen account.",
@@ -5684,7 +5684,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The service confirms deletion (or scheduled deletion).",
@@ -5782,7 +5782,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "An empty compose window with To/Subject/body fields opens.",
@@ -5880,7 +5880,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The message appears in Sent (or the thread) and the compose window closes.",
@@ -5978,7 +5978,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "A reply draft addressed to the sender (or all) is open with the original quoted/linked.",
@@ -6076,7 +6076,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "A forward draft with empty To and the original content is open.",
@@ -6174,7 +6174,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The attachment chip with file name appears in the draft.",
@@ -6272,7 +6272,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The message leaves the Inbox and is findable in All Mail/Archive.",
@@ -6370,7 +6370,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The message is in Trash/Deleted Items and not in its folder.",
@@ -6468,7 +6468,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The message shows the label or is listed in the folder.",
@@ -6566,7 +6566,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "New compose windows include the signature.",
@@ -6664,7 +6664,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Settings show the responder on for the dates.",
@@ -6762,7 +6762,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The sender appears in the blocked list.",
@@ -6860,7 +6860,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The message returns to a draft/compose state or is shown as unsent.",
@@ -6958,7 +6958,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The contact is listed.",
@@ -7056,7 +7056,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "An empty conversation with an empty prompt box is shown.",
@@ -7154,7 +7154,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The prompt appears in the conversation and a response begins streaming.",
@@ -7252,7 +7252,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "A file chip/thumbnail appears in the prompt box.",
@@ -7350,7 +7350,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The edited prompt shows and a new response is generated from it.",
@@ -7448,7 +7448,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The thumb control shows the selected state / feedback acknowledgment.",
@@ -7546,7 +7546,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The chat is listed under the new name.",
@@ -7644,7 +7644,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The chat no longer appears in history.",
@@ -7742,7 +7742,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "A share link is created/copied and shown.",
@@ -7852,7 +7852,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Matching chats are listed.",
@@ -7950,7 +7950,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Speech is transcribed into the prompt box or submitted as a voice turn.",
@@ -8048,7 +8048,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The picker shows the selected model/mode.",
@@ -8146,7 +8146,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The project is listed.",
@@ -8244,7 +8244,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "Settings show the saved instructions.",
@@ -8342,7 +8342,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The toggle shows the chosen state.",
@@ -8440,7 +8440,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The service confirms an export is prepared (download link/email).",
@@ -8538,7 +8538,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "An image appears in the response.",
@@ -8636,7 +8636,7 @@
      "intent_marker": "🧠🗯",
      "intent_modality_operator": "OP-IMG",
      "intent_process_operator": "operative_intent",
-     "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"
+     "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"
     },
     "test_post": {
      "predicate": "The image appears attached in the prompt box.",

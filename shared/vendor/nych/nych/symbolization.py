@@ -76,7 +76,7 @@ _SYMBOL_TABLE: dict[str, dict[str, str]] = {
         "check": "✅",
         "observe": "👀",
         "visualize": "👁️",
-        "hear": "👂",
+        "hear": "👂👂",
         "smell": "👃",
         "taste": "👅",
         "think": "🧠",
