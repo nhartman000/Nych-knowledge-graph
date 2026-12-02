@@ -1,4 +1,4 @@
-"""Pure rules for harvest job B (no spaCy): amount ranges, modality (🧠🗯 default for internal senses, 💭 only for explicit
+"""Pure rules for harvest job B (no spaCy): amount ranges, modality (🧠🗯 default for internal senses, 🧠💭 only for explicit
 recall cues), platform hints, boilerplate/CTA filters, <=25-token quotes."""
 import re
 NUM = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "twelve": 12, "fifteen": 15, "twenty": 20, "thirty": 30}
@@ -23,7 +23,7 @@ LISTEN = {"listen", "hear"}
 def modality(verb, text, canonical, obj=""):
     v = verb.split()[0]
     if v in ("remember", "recall") or (v == "keep" and RECALL.search(text) and "mind" in text.lower()):
-        return "💭", "explicit_recall_cue"
+        return "🧠💭", "explicit_recall_cue"
     if (v == "make" and re.match(r"(?i)\s*(sure|certain)\b", obj or "")) or v in MENTAL or verb in ("make sure", "keep in mind", "think about") or (v == "keep" and re.search(r"(?i)\bkeep\b[^.]{0,20}\bin mind\b", text)): return "🧠🗯", "internal_sense_default"
     if v in LOOK or canonical in ("VERIFY_STATE", "REVIEW_CONTENT"): return "👀²", "look"
     if v in LISTEN: return "👂👂", "listen_external"

@@ -31,7 +31,7 @@ EXIT = {"TAP_OR_CLICK": "screen_shows(next view or state for <target>)", "SELECT
 LOOK = {"VERIFY_STATE", "REVIEW_CONTENT", "WAIT"}
 def ops(c):
     if c in LOOK: return [{"op": "👀²", "verb": "look", "role": "OPERATE"}, {"op": "👀²", "verb": "verify", "role": "TEST"}]
-    if c == "KEEP_REMEMBER": return [{"op": "🙌", "verb": "note", "role": "OPERATE"}, {"op": "💭", "verb": "remember", "role": "internal (explicit recall cue 'remember'/'note')"}, {"op": "👀²", "verb": "verify", "role": "TEST"}]
+    if c == "KEEP_REMEMBER": return [{"op": "🙌", "verb": "note", "role": "OPERATE"}, {"op": "🧠💭", "verb": "remember", "role": "internal (explicit recall cue 'remember'/'note')"}, {"op": "👀²", "verb": "verify", "role": "TEST"}]
     return [{"op": "🙌", "verb": "operate", "role": "OPERATE"}, {"op": "👀²", "verb": "verify", "role": "TEST"}]
 def quote(a):
     w = a["text"].split()
@@ -52,7 +52,7 @@ for rank, (c, n) in enumerate(C.most_common(), 1):
       "examples": [{"quote": quote(a), "url": a["url"], "retrieved": a["retrieved"], "section": a["section"], "step_no": a["step_no"] or None} for a in ex],
       "tote_template": {"test_entry": "👀² verify precondition: target <object> visible/available", "operate": [o for o in ops(c) if o["role"] != "TEST"] + [{"canonical": c, "object": "<object>"}],
         "test_exit": "👀² verify", "exit_gate": {"type": "exit", "conditions": EXIT.get(c, f"{c.lower()}_complete == true [inferred]"), "outcomes": ["PASS", "FAIL", "INTERMEDIATE"],
-        "on_fail": "repeat OPERATE (max 3) else INTERMEDIATE"}, "internal_senses": "none (text-implied only)" if c != "KEEP_REMEMBER" else "💭 (explicit recall cue)"}})
+        "on_fail": "repeat OPERATE (max 3) else INTERMEDIATE"}, "internal_senses": "none (text-implied only)" if c != "KEEP_REMEMBER" else "🧠💭 (explicit recall cue)"}})
 json.dump({"generated": __import__("time").strftime("%Y-%m-%d"), "n_actions": N, "actions": res}, open(O("canonical_actions.json"), "w"), indent=1, ensure_ascii=False)
 # chart
 cv = cov["curve"]; xs = [int(k) for k in cv]; ys = [100 * v for v in cv.values()]

@@ -8067,7 +8067,7 @@
       "role": "OPERATE"
      },
      {
-      "op": "💭",
+      "op": "🧠💭",
       "verb": "remember",
       "role": "internal (explicit recall cue 'remember'/'note')"
      },
@@ -8087,7 +8087,7 @@
      ],
      "on_fail": "repeat OPERATE (max 3) else INTERMEDIATE"
     },
-    "internal_senses": "💭 (explicit recall cue)"
+    "internal_senses": "🧠💭 (explicit recall cue)"
    }
   },
   {

@@ -9,7 +9,7 @@ Everything here is a **draft produced by an AI agent (Grok Bot) on 2026-11-02**.
 
 ## What the project is
 Instructional text -> T.O.T.E. loops (Test-Operate-Test-Exit). Each loop row has modality operators (🙌 external kinesthetic
-operate, 👀 external visual test with superscript verb form, internal senses with a 🧠🗯/💭 marker), actor, action, object,
+operate, 👀 external visual test with superscript verb form, internal senses with a 🧠🗯/🧠💭 marker), actor, action, object,
 perspective/location and an exit condition stored as a g8son-style Gate. Rows live in a Kùzu graph (`shared/data/tote.kuzu`,
 rebuilt by the script). Every row carries provenance (book: Gutenberg ID + page; web: URL + retrieval date + section/step + quote).
 

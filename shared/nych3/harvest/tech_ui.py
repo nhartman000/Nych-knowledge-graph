@@ -80,7 +80,7 @@ def modality(verb: str, canon: str) -> tuple[str, list]:
     if canon in LOOK:
         return f"{verb},👀² ; verify,👀²", [("OP-VE", f"{verb}|operate"), ("OP-VE", "verify|test")]
     if canon == "KEEP_REMEMBER":
-        return f"{verb},🙌 ; remember,💭 ; verify,👀²", [("OP-KE", f"{verb}|operate"), ("OP-MEM", "remember|explicit_recall_cue"), ("OP-VE", "verify|test")]
+        return f"{verb},🙌 ; remember,🧠💭 ; verify,👀²", [("OP-KE", f"{verb}|operate"), ("OP-MEM", "remember|explicit_recall_cue"), ("OP-VE", "verify|test")]
     return f"{verb},🙌 ; verify,👀²", [("OP-KE", f"{verb}|operate"), ("OP-VE", "verify|test")]
 
 

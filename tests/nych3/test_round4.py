@@ -46,12 +46,12 @@ def _marker(t):
 
 def test_imagined_is_default_memory_only_on_explicit_recall_cue():
     mm = MR["mental_markers"]
-    assert mm["imagined"] == "🧠🗯" and mm["memory"] == "💭"
+    assert mm["imagined"] == "🧠🗯" and mm["memory"] == "🧠💭"
     assert set(mm["memory_cues"]) >= {"remember", "recall", "as before", "exactly as last time"}
     assert "recollect" not in mm["memory_cues"] and "as previously" not in mm["memory_cues"]
     assert _marker("Knead the dough until smooth.") == [("🧠🗯", "no_memory_cue")]
-    assert _marker("Knead the dough until smooth, exactly as last time.") == [("💭", "exactly as last time")]
-    assert _marker("Knead the dough until smooth as before.") == [("💭", "as before")]
+    assert _marker("Knead the dough until smooth, exactly as last time.") == [("🧠💭", "exactly as last time")]
+    assert _marker("Knead the dough until smooth as before.") == [("🧠💭", "as before")]
 
 
 def test_reduced_clause_sense_is_not_a_test_of_the_main_verb():
@@ -95,6 +95,6 @@ def test_demo_encode_offline(tmp_path):
     res = encode("Stir the sauce with a spoon until thick, exactly as last time", "cooking", tmp_path / "none.kuzu")
     lp = res["loops"][0]
     assert res["sentence"].endswith(".") and lp["row"]["action"] == "stir," and lp["exit_gate"]["tier"] == "explicit"
-    assert lp["steps"][0]["mental_marker"] == "💭" and lp["provenance"]["isbn"] is None and lp["graph"] == {"available": False}
+    assert lp["steps"][0]["mental_marker"] == "🧠💭" and lp["provenance"]["isbn"] is None and lp["graph"] == {"available": False}
     assert "UNRESOLVED" in lp["row"]["perspective_location"]   # 'as last time' is not a place
     assert "LOOP 1" in render(res)

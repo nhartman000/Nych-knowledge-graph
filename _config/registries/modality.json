@@ -1,5 +1,5 @@
 {
- "_doc": "Invariant modality operators (user-defined, 2026-11-01). Emotional connotation goes in the Gestalt, never in the modality. Superscripts apply to external visual only (per user); see docs in CONTEXT.md.",
+ "_doc": "Invariant modality operators (user-defined, 2026-11-01). Emotional connotation goes in the Gestalt, never in the modality. Superscripts apply to external visual only (per user); see docs in CONTEXT.md. Memory 🧠💭 (was 💭) per owner approval 2026-12-01: approved invariants must be homogeneous throughout.",
  "operators": {
   "internal_kinesthetic": "🫶",
   "external_kinesthetic": "🙌",
@@ -7,7 +7,7 @@
   "internal_visual": "👁️",
   "internal_auditory": "👂",
   "external_auditory": "👂👂",
-  "memory": "💭",
+  "memory": "🧠💭",
   "imagine": "🧠🗯",
   "smell": "👃",
   "taste": "👅"
@@ -271,7 +271,7 @@
   "provenance": "default"
  },
  "mental_markers": {
-  "_doc": "User rule 2026-11-02 (round 3): imagine/projection is 🧠🗯 (replaces the old eye-in-speech-bubble glyph, which was too close to 👁️). Every INTERNAL sense (internal_visual 👁️, internal_auditory 👂, internal_kinesthetic 🫶) also carries a mental marker: 💭 remembered or 🧠🗯 imagined. Chosen deterministically: a memory cue in the sentence -> 💭, otherwise 🧠🗯; the deciding cue is recorded. Round 4 user decision: memory is itself imagined, so 🧠🗯 is the DEFAULT on every internal sense; 💭 only for an explicit accurate-recall cue (remember, recall, as before, exactly as last time). 'recollect'/'as previously' dropped.",
+  "_doc": "User rule 2026-11-02 (round 3): imagine/projection is 🧠🗯 (replaces the old eye-in-speech-bubble glyph, which was too close to 👁️). Every INTERNAL sense (internal_visual 👁️, internal_auditory 👂, internal_kinesthetic 🫶) also carries a mental marker: 🧠💭 remembered or 🧠🗯 imagined. Chosen deterministically: a memory cue in the sentence -> 🧠💭, otherwise 🧠🗯; the deciding cue is recorded. Round 4 user decision: memory is itself imagined, so 🧠🗯 is the DEFAULT on every internal sense; 🧠💭 only for an explicit accurate-recall cue (remember, recall, as before, exactly as last time). 'recollect'/'as previously' dropped. Note 2026-12-01: the memory glyph is now 🧠💭 (was 💭) per owner approval; rules above unchanged.",
   "internal_channels": [
    "internal_visual",
    "internal_auditory",
@@ -286,7 +286,7 @@
    "exactly as last time",
    "as last time"
   ],
-  "memory": "💭",
+  "memory": "🧠💭",
   "imagined": "🧠🗯",
   "default_cue": "no_memory_cue"
  },

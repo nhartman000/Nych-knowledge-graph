@@ -22,12 +22,14 @@ One row = one TOTE loop. Cells: **modality operators** (one cell, every operator
 | internal visual | 👁️ |
 | internal auditory | 👂 |
 | external auditory | 👂👂 |
-| memory | 💭 |
+| memory | 🧠💭 |
 | imagine | 🧠🗯 |
-
-Rule (user, 2026-11-02): imagine/projection is 🧠🗯, and mental/projection verbs (determine, decide, judge, estimate, plan, consider) map to it. Every internal sense (👁️, 👂, 🫶) also carries a mental marker: 💭 remembered (cue: remember / recall / as before) or 🧠🗯 imagined (default). The deciding cue is recorded.
 | smell | 👃 |
 | taste | 👅 |
+
+Rule (user, 2026-11-02): imagine/projection is 🧠🗯, and mental/projection verbs (determine, decide, judge, estimate, plan, consider) map to it. Every internal sense (👁️, 👂, 🫶) also carries a mental marker: 🧠💭 remembered (cue: remember / recall / as before) or 🧠🗯 imagined (default). The deciding cue is recorded.
+
+Note (2026-12-01): memory is 🧠💭 (was 💭) per owner approval; the operator set is homogeneous across registry, code, data and docs.
 
 Superscripts (external visual only, per user): **¹** progressive/gerund (*looking*), **²** base/infinitive (*to look*), **³** past or past participle (*looked*). **⁴** present finite (*looks*) is a NYCH3 extension -- open question. Emotional connotation belongs in the Gestalt, never the modality.
 
