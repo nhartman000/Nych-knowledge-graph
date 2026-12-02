@@ -131,7 +131,7 @@ def make_loop(s, srcs):
                          "on_false": "EXIT(not_applicable): do not operate"},
             "operate": {"function": s["op"], "operator": "🙌", "modality_operator": "OP-KE", "process_operator": "execute", "count": 1,
                         "intent_marker": "🧠🗯", "intent_modality_operator": "OP-IMG", "intent_process_operator": "operative_intent",
-                        "intent_mapping_flag": "GAP-2: 🗯️ operative_intent has no exact 10-operator equivalent; 🧠🗯 used by marker convention"},
+                        "intent_mapping_flag": "GAP-2: operative_intent is written 🧠🗯 (approved homogeneous operators 2026-12-01); imagine is not exactly plan/intent"},
             "test_post": {"predicate": s["post"], "operator": "👀²", "modality_operator": "OP-VE", "process_operator": "external_observe",
                           "observation_window_s": {"min": 0, "max": 30, "kind": "authored range, not sourced"}},
             "exit": {"success": "EXIT(success) when test_post is observed true",

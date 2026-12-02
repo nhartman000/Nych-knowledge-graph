@@ -38,12 +38,14 @@ import json
 from pathlib import Path
 
 # The invariant modality operators, mirroring T.O.T.E-loops'
-# modality_operators table. These may never be remapped.
+# modality_operators table. These may never be remapped. Glyphs follow the
+# canonical operator set approved 2026-12-01: external visual 👀, internal
+# visual 👁️, imagine 🧠🗯, external kinesthetic 🙌.
 MODALITY_OPERATORS = {
     "external_observe": "👀",
-    "internal_model": "👁️🧠",
-    "operative_intent": "🗯️",
-    "execute": "💪",
+    "internal_model": "👁️",
+    "operative_intent": "🧠🗯",
+    "execute": "🙌",
 }
 
 _OPERATOR_WORDS = set(MODALITY_OPERATORS) | set(MODALITY_OPERATORS.values())
@@ -74,7 +76,7 @@ class SessionInvariants:
         """True when `symbol_id` contains any modality operator glyph.
         Operators are invariant in both directions: an operator is never
         remapped, and no other word may be given an operator's glyph."""
-        # Strip emoji variation selectors so "🗯" and "🗯️" compare equal.
+        # Strip emoji variation selectors so "👁" and "👁️" compare equal.
         def bare(s: str) -> str:
             return s.replace("️", "").replace("︎", "")
         sid = bare(str(symbol_id))
