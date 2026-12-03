@@ -1,0 +1,75 @@
+{"id": "G151", "gold": "slip: stitch ; amt 1 || knit: stitch ; amt 1 || purl: stitch ; amt 2 || knit: stitch ; amt 2 || repeat ; exit implied \"to end\"", "confidence": "medium", "note": "'knitting last stitch' treated as participle, not a loop"}
+{"id": "G152", "gold": "make: chain ; amt 30 || turn || make: double @stitch || fasten @button", "confidence": "high", "note": ""}
+{"id": "G153", "gold": "make: tassel, yarn || attach: cord @top", "confidence": "medium", "note": "'by a crocheted cord' taken as tool object; colored yarn as material"}
+{"id": "G154", "gold": "knit: stitch ; amt 2 || narrow || continue", "confidence": "high", "note": ""}
+{"id": "G155", "gold": "make: loop || knit: loop", "confidence": "medium", "note": "pronoun 'it' resolved to loop; 'proceed to' treated as auxiliary"}
+{"id": "G156", "gold": "take: stitch @needle ; amt 26 || take: stitch @side ; exit explicit \"until but 42 stitches are left on both idle needles\"", "confidence": "high", "note": ""}
+{"id": "G157", "gold": "make: buttonhole ; amt 5 || begin: narrowing @row", "confidence": "high", "note": ""}
+{"id": "G158", "gold": "use: needle, yarn, worsted", "confidence": "medium", "note": "'No. 16' is a size, not an amount"}
+{"id": "G159", "gold": "repeat: row ; exit explicit \"seven times\"", "confidence": "medium", "note": "repeat count treated as explicit exit; 'when you will have...' is a consequence, not a separate step"}
+{"id": "G160", "gold": "sew: sleeve || place: sleeve-seam @front", "confidence": "high", "note": ""}
+{"id": "G161", "gold": "miss: stitch || make: double @stitch || turn", "confidence": "medium", "note": "verbless 'a double in each...' given implied action make"}
+{"id": "G162", "gold": "fasten: wool || make: star, star @shoulder @chain ; amt 9", "confidence": "medium", "note": "elided second 'make' merged into one loop; 'where you started' clause has no PP head"}
+{"id": "G163", "gold": "slip: stitch @needle ; amt 18 || join: color || knit: stitch ; amt 21 || turn || knit", "confidence": "high", "note": ""}
+{"id": "G164", "gold": "divide: width ; exit implied \"into three parts\"", "confidence": "medium", "note": "'into three parts' read as a result state, not a locative"}
+{"id": "G165", "gold": "fasten: yarn @front || work: row", "confidence": "high", "note": ""}
+{"id": "G166", "gold": "sew: seam", "confidence": "high", "note": ""}
+{"id": "G167", "gold": "take: length || make: knot @end || pass: end @knot ; exit implied \"to form a loop\" || tie: end", "confidence": "medium", "note": "'through it' resolved to knot; purpose clause read as result exit; lead-in clause not a loop"}
+{"id": "G168", "gold": "knit: stitch, stitch @back @needle @palm @another ; amt 5, 6 || pick up: stitch @base @needle ; amt 3 || knit: round @stitch ; amt 26 || narrow", "confidence": "medium", "note": "elided second 'knit' (6 from palm) merged into the first loop"}
+{"id": "G169", "gold": "slip: stitch ; amt 1 || knit: stitch ; amt 1 || purl: stitch ; amt 2 || knit: stitch ; amt 2 || repeat ; exit explicit \"5 times\" || purl: stitch ; amt 2 || knit: stitch ; amt 1 || turn", "confidence": "high", "note": ""}
+{"id": "G170", "gold": "knit ; exit implied \"to within 7 stitches of the end\" || break: wool || fasten @end", "confidence": "low", "note": "verbless 'Plain to within...' given implied action knit"}
+{"id": "G171", "gold": "gather: end || finish: cord, tassel, bow", "confidence": "high", "note": ""}
+{"id": "G172", "gold": "make: row || work ; exit explicit \"for 8 rows\"", "confidence": "medium", "note": "parenthetical stitch gloss not counted as loops; 'in seed-stitch' treated as manner"}
+{"id": "G173", "gold": "cast on: stitch ; amt 70 || knit ; exit explicit \"until cloth is about 10 inches square\" || bind off", "confidence": "high", "note": ""}
+{"id": "G174", "gold": "make: star @row ; amt 12", "confidence": "high", "note": ""}
+{"id": "G175", "gold": "make: chain || lace || tie @sleeve ; exit implied \"in a little bow\"", "confidence": "medium", "note": "'in a little bow' read as result state"}
+{"id": "G176", "gold": "knit: round ; amt 22 || narrow || knit: stitch ; amt 1 || repeat ; exit implied \"around\" || knit: round ; amt 1 || repeat", "confidence": "high", "note": ""}
+{"id": "G177", "gold": "widen @stitch", "confidence": "high", "note": ""}
+{"id": "G178", "gold": "knit: row ; amt 34 || knit: stitch ; amt 43 || bind off: stitch ; amt 18 || knit: stitch ; amt 43 || continue: front", "confidence": "medium", "note": "'continue with the front' — front as with-object"}
+{"id": "G179", "gold": "make: treble, white @space ; amt 2", "confidence": "high", "note": ""}
+{"id": "G180", "gold": "continue ; exit explicit \"until you have 36 stitches on the needle\"", "confidence": "high", "note": ""}
+{"id": "G181", "gold": "cast on: stitch @needle ; amt 18", "confidence": "high", "note": ""}
+{"id": "G182", "gold": "cast on: stitch ; amt 85 || knit", "confidence": "high", "note": ""}
+{"id": "G183", "gold": "change @needle || knit: rib ; amt 12 || change @needle || knit: stitch ; amt 4 || narrow || repeat ; exit implied \"across\" || knit: rib ; amt 12 || join: angora || knit: rib ; amt 7 || bind off", "confidence": "high", "note": ""}
+{"id": "G184", "gold": "knit: crown @stitch", "confidence": "high", "note": ""}
+{"id": "G185", "gold": "continue ; exit explicit \"until the border is five checks deep, or 30 rows\"", "confidence": "high", "note": ""}
+{"id": "G186", "gold": "knit: piece", "confidence": "high", "note": ""}
+{"id": "G187", "gold": "run: stitch @needle || knit: stitch @stitch ; amt 2 || purl: stitch ; exit explicit \"for 12 rows\" ; amt 2", "confidence": "medium", "note": "'for 12 rows' scopes the rib pair; attached to the last loop"}
+{"id": "G188", "gold": "continue ; exit explicit \"for 2 inches\"", "confidence": "high", "note": ""}
+{"id": "G189", "gold": "run: band, tape @beading || make: bow", "confidence": "high", "note": ""}
+{"id": "G190", "gold": "pick up: stitch @base ; amt 4", "confidence": "medium", "note": "'making 48 stitches' treated as participle, not exit"}
+{"id": "G191", "gold": "use: thread ; amt 2", "confidence": "high", "note": ""}
+{"id": "G192", "gold": "draw: loop || insert: hook @ring || draw: loop || wool over || insert: hook @ring || draw: loop || wool over || draw @loop || chain ; amt 1 || repeat ; exit explicit \"until you have 11 wedge-stitches in the ring\" || join", "confidence": "medium", "note": "'wool over' as a bare-verb loop; 'draw through all the loops' locative"}
+{"id": "G193", "gold": "cast on: stitch, yarn, needle ; amt 15", "confidence": "medium", "note": "'using ... needles' taken as tool object"}
+{"id": "G194", "gold": "knit: stitch ; amt 6 || turn || knit @stitch || turn", "confidence": "high", "note": ""}
+{"id": "G195", "gold": "decrease: stitch ; exit explicit \"until you have 12 stitches on each of two needles opposite each other\"", "confidence": "high", "note": ""}
+{"id": "G196", "gold": "cast on: stitch @needle ; amt 52", "confidence": "high", "note": ""}
+{"id": "G197", "gold": "knit: stitch ; amt 2 || purl: stitch ; amt 1", "confidence": "high", "note": ""}
+{"id": "G198", "gold": "make: star @chain ; amt 8 || widen || make: star ; amt 1 || widen || make: star ; amt 9 || widen ; exit explicit \"twice\" || make: star ; amt 1 || widen || make: star ; amt 8", "confidence": "low", "note": "parenthesised group 'twice' not expandable in notation; verbless star counts given action make"}
+{"id": "G199", "gold": "chain ; amt 3 || miss: stitch || make: treble, white @next || make: treble @stitch || repeat ; exit implied \"around\" || join", "confidence": "medium", "note": "'with white' attachment ambiguous; elided second treble kept as own loop (introduced by 'then')"}
+{"id": "G200", "gold": "slip: stitch ; amt 1 || purl: stitch ; amt 1 || knit: stitch ; amt 2 || purl: stitch ; amt 2 || repeat ; exit implied \"to end\"", "confidence": "medium", "note": "'knitting last stitch' treated as participle, not a loop"}
+{"id": "G201", "gold": "leave: double ; amt 8 || work: front @double", "confidence": "high", "note": ""}
+{"id": "G202", "gold": "cast on: stitch ; amt 97", "confidence": "high", "note": ""}
+{"id": "G203", "gold": "join @arm", "confidence": "high", "note": ""}
+{"id": "G204", "gold": "repeat ; exit implied \"to end of round\"", "confidence": "high", "note": ""}
+{"id": "G205", "gold": "work: row || break: wool || fasten: wool", "confidence": "high", "note": ""}
+{"id": "G206", "gold": "chain: stitch || turn", "confidence": "high", "note": ""}
+{"id": "G207", "gold": "knit ; exit explicit \"for 44 rounds, or until the wrist is as long as desired\" || knit: round ; amt 16", "confidence": "high", "note": ""}
+{"id": "G208", "gold": "widen @stitch", "confidence": "high", "note": ""}
+{"id": "G209", "gold": "-", "confidence": "medium", "note": "descriptive modal 'may begin'"}
+{"id": "G210", "gold": "follow: row", "confidence": "low", "note": "'Like 114th' treated as follow-row reference rather than skipped cross-ref"}
+{"id": "G211", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G212", "gold": "chain ; amt 5 || join ; exit implied \"to form a ring\"", "confidence": "high", "note": ""}
+{"id": "G213", "gold": "follow: row, white", "confidence": "low", "note": "'Like 3d row' treated as follow-row reference rather than skipped cross-ref"}
+{"id": "G214", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G215", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G216", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G217", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G218", "gold": "knit: rib ; amt 29", "confidence": "high", "note": ""}
+{"id": "G219", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G220", "gold": "-", "confidence": "low", "note": "verbless row line; could be an elided 'make 15 crosses'"}
+{"id": "G221", "gold": "chain ; amt 4 || make: treble @loop ; amt 3 || chain ; amt 1 || make: treble @loop ; amt 3 || repeat ; exit implied \"across the row\" || turn", "confidence": "medium", "note": "verbless treble groups given action make; 'ending with 4 trebles' not a loop"}
+{"id": "G222", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G223", "gold": "make: row, yarn @sweater ; amt 4", "confidence": "high", "note": ""}
+{"id": "G224", "gold": "darn: yarn", "confidence": "medium", "note": "'making three rows' treated as participle, not exit"}
+{"id": "G225", "gold": "-", "confidence": "high", "note": ""}

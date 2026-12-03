@@ -1,0 +1,75 @@
+{"id": "G076", "gold": "mix: dressing || arrange @nest", "confidence": "medium", "note": "'small quantity' not encoded as amt"}
+{"id": "G077", "gold": "melt: chocolate ; amt 2 square || pour: custard @chocolate || cool || add: cream", "confidence": "medium", "note": "'by placing in saucepan' treated as means, not loop; 'before adding cream' counted as a step"}
+{"id": "G078", "gold": "pour: sauce", "confidence": "medium", "note": "'over all' not taken as locative"}
+{"id": "G079", "gold": "follow: recipe", "confidence": "high", "note": ""}
+{"id": "G080", "gold": "shape || place @sheet || rise || bake ; exit implied \"twenty minutes\"", "confidence": "medium", "note": "'in parallel rows' treated as manner, not @"}
+{"id": "G081", "gold": "clean: head || wash: head || soak @water ; exit implied \"one hour\"", "confidence": "medium", "note": "soak object implicit; 'in cold water' as locative"}
+{"id": "G082", "gold": "turn @mould ; exit implied \"into small, slightly buttered moulds\" || put @pan || surround: water || cover: paper || bake @oven ; exit implied \"twenty minutes\"", "confidence": "medium", "note": "destination exit tier applied to transfer verbs with into-PP"}
+{"id": "G083", "gold": "slip @spoon @water ; exit implied \"into boiling water\" || cook ; exit implied \"eight minutes\"", "confidence": "medium", "note": "destination exit tier"}
+{"id": "G084", "gold": "mix: ingredient || bake @pan ; exit implied \"fifty minutes\"", "confidence": "high", "note": ""}
+{"id": "G085", "gold": "cut: slice @end || draw: skin || press: onion @grater", "confidence": "medium", "note": "'from root end' as directional @; rotary-motion participle not a loop"}
+{"id": "G086", "gold": "add: brain || drop: mixture @ring ; exit implied \"into greased muffin rings\"", "confidence": "medium", "note": "destination exit tier"}
+{"id": "G087", "gold": "wipe: damson, cheese-cloth || prick: fruit, needle || weigh", "confidence": "medium", "note": "tool head lemma (piece vs cheese-cloth); 'five or six times' not object amt"}
+{"id": "G088", "gold": "make: custard || strain || cool || add: cream || freeze ; exit implied \"to a mush\"", "confidence": "high", "note": ""}
+{"id": "G089", "gold": "mix: shallot, salt, paprika, juice, oil ; amt 1 teaspoon, 3/4 teaspoon, 1/8 teaspoon, 2 tablespoon, 4 tablespoon", "confidence": "medium", "note": "amt formatting of fractions uncertain"}
+{"id": "G090", "gold": "prepare: mushroom", "confidence": "medium", "note": "near cross-reference ('as for Stewed Mushrooms') but names a physical step"}
+{"id": "G091", "gold": "dip @cream || roll @flour || saute @lard ; exit implied \"three minutes\"", "confidence": "medium", "note": "'each' pronoun object dropped; media treated as locatives"}
+{"id": "G092", "gold": "put @baking-dish || cover: crumb || bake ; exit implied \"twenty minutes\"", "confidence": "high", "note": ""}
+{"id": "G093", "gold": "remove: pan @oven ; mod 🙌,👀 ; actor passive || cut: part ; actor passive || return: remainder @oven ; actor passive", "confidence": "low", "note": "conditional passive procedure; whether condition is a 👀 test and whether these count as instructed loops"}
+{"id": "G094", "gold": "scald: teapot", "confidence": "high", "note": ""}
+{"id": "G095", "gold": "line: mould, cream || put: layer || fill: centre, strawberry, fruit || cover: cream || pack @salt @ice || stand ; exit implied \"one hour\"", "confidence": "medium", "note": "'layer of lady fingers' head lemma; pack-in as locative"}
+{"id": "G096", "gold": "put @kettle || cover: water || add: carrot, onion, celery ; amt 2 slice, 2 slice, 1 stalk", "confidence": "medium", "note": "head lemma slice/stalk vs ingredient; amt format"}
+{"id": "G097", "gold": "brush: edge, milk", "confidence": "high", "note": ""}
+{"id": "G098", "gold": "wet: edge || put @rim", "confidence": "medium", "note": "'having rim come close to edge' not a loop"}
+{"id": "G099", "gold": "add: chocolate || stir ; mod 🙌,👀 ; exit explicit \"until chocolate is melted\" || boil ; exit implied \"seven minutes longer\"", "confidence": "high", "note": ""}
+{"id": "G100", "gold": "clean: oyster || parboil: oyster || drain || add: bone, meat, water, celery, onion @liquor", "confidence": "medium", "note": "object list head lemmas"}
+{"id": "G101", "gold": "cut: steak ; actor passive", "confidence": "low", "note": "could be descriptive advice (-) rather than procedural passive"}
+{"id": "G102", "gold": "add: soda", "confidence": "medium", "note": "'before putting into pans' not counted as separate loop"}
+{"id": "G103", "gold": "remove @fondant || invert || slip @fork @board ; exit implied \"to a board\"", "confidence": "medium", "note": "destination exit tier"}
+{"id": "G104", "gold": "spread: piece, sardine", "confidence": "medium", "note": "participial 'rubbed to a paste ... seasoned' treated as prep state"}
+{"id": "G105", "gold": "mix: juice, rind, sugar, yolk || cook @boiler ; exit implied \"ten minutes\" || add: cocoanut", "confidence": "high", "note": ""}
+{"id": "G106", "gold": "cream: butter || add: sugar || beat || add: yolk, white, flour, mace, brandy", "confidence": "medium", "note": "'continue beating' as a bare-verb loop"}
+{"id": "G107", "gold": "drop: portion @spoon @dripping-pan ; exit implied \"on a buttered inverted dripping-pan\"", "confidence": "medium", "note": "destination exit tier"}
+{"id": "G108", "gold": "sprinkle: salt, pepper || dip @flour @egg @crumb || fry @fat @butter ; mod 🙌,👀 ; exit explicit \"until well browned\" || remove: cutlet @stewpan || pour: sauce ; amt 1 1/2 cup", "confidence": "medium", "note": "dip media as locatives vs objects; amt format"}
+{"id": "G109", "gold": "cut @strip", "confidence": "medium", "note": "'in strips' result form vs locative; no exit"}
+{"id": "G110", "gold": "cook: onion, mushroom, butter ; exit implied \"five minutes\" || add: flour || pour: liquor, stock", "confidence": "high", "note": ""}
+{"id": "G111", "gold": "spread: steak, butter || sprinkle: salt, pepper, parsley", "confidence": "high", "note": ""}
+{"id": "G112", "gold": "clean: stem || break @piece || cover: water || cook ; exit explicit \"until stock is reduced to one-third cup\"", "confidence": "high", "note": ""}
+{"id": "G113", "gold": "make || cover: bottom, mixture ; amt 1/2", "confidence": "medium", "note": "'make same as other jellies' kept as bare loop"}
+{"id": "G114", "gold": "season: salt, pepper", "confidence": "high", "note": ""}
+{"id": "G115", "gold": "follow: recipe", "confidence": "high", "note": ""}
+{"id": "G116", "gold": "cover: centre, spinach", "confidence": "high", "note": ""}
+{"id": "G117", "gold": "reduce: stock ; exit implied \"to three-fourths cup\" || cool || remove: fat", "confidence": "high", "note": ""}
+{"id": "G118", "gold": "place: zephyrette || press", "confidence": "high", "note": ""}
+{"id": "G119", "gold": "cook: meal @water ; exit implied \"twenty minutes\" || add: milk, ingredient, yolk, butter, white", "confidence": "high", "note": ""}
+{"id": "G120", "gold": "season: sauce, paprika", "confidence": "high", "note": ""}
+{"id": "G121", "gold": "remove: cracker || turn: chowder @tureen ; exit implied \"into a tureen\" || put: cracker @top", "confidence": "medium", "note": "destination exit tier"}
+{"id": "G122", "gold": "fry @fat || drain @paper", "confidence": "high", "note": ""}
+{"id": "G123", "gold": "add: onion, oyster", "confidence": "medium", "note": "relative quantities ('equal quantity', 'twice') not encoded as amt"}
+{"id": "G124", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G125", "gold": "add: yolk, seasoning, corn-starch, cream", "confidence": "high", "note": ""}
+{"id": "G126", "gold": "cook: milk, crumb ; exit implied \"ten minutes\" || add: salmon || add: cream, egg, butter, salt, pepper", "confidence": "high", "note": ""}
+{"id": "G127", "gold": "season: salt, pepper || put @frying-pan || moisten: milk, cream || stir ; exit explicit \"until well mixed\" || spread || place @part", "confidence": "medium", "note": "final 'where it may slowly brown' not encoded as exit"}
+{"id": "G128", "gold": "turn @platter || pour: sauce", "confidence": "high", "note": ""}
+{"id": "G129", "gold": "marinate: dressing", "confidence": "high", "note": ""}
+{"id": "G130", "gold": "cool || cut: meat @cheek", "confidence": "high", "note": ""}
+{"id": "G131", "gold": "pare: pear ; amt 4 || cut @fourth || saute @butter ; mod 🙌,👀 ; exit explicit \"until browned\"", "confidence": "medium", "note": "'in fourths' as @ vs result"}
+{"id": "G132", "gold": "wipe: chop || sprinkle: salt, pepper || place @frying-pan || cook ; mod 🙌,👀 ; exit explicit \"until tender, and well browned on each side\"", "confidence": "medium", "note": "'tender' may imply a touch/fork test glyph beyond 👀"}
+{"id": "G133", "gold": "mix: cream, crumb, salt", "confidence": "high", "note": ""}
+{"id": "G134", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G135", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G136", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G137", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G138", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G139", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G140", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G141", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G142", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G143", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G144", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G145", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G146", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G147", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G148", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G149", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G150", "gold": "use: recipe ; amt 1/2 || add: molasses, meat ; amt 2 tablespoon, 1 cup", "confidence": "medium", "note": "has '(see p. 54)' cross-ref but also concrete steps; kept"}

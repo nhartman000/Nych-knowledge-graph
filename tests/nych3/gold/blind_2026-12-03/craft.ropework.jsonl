@@ -1,0 +1,75 @@
+{"id": "G226", "gold": "pass: end @spar @timber || pass: end @itself || pass: end @spar || pass: end @itself @rope @spar", "confidence": "medium", "note": "elliptical 'over and around the spar' treated as its own pass loop"}
+{"id": "G227", "gold": "take: spar, piece", "confidence": "medium", "note": "'piece of wood' head taken as piece, not wood"}
+{"id": "G228", "gold": "form: bight || lay: end @top @part", "confidence": "medium", "note": "instrumental gerund 'by laying' counted as a separate loop"}
+{"id": "G229", "gold": "pass: bight @end @part || take: twist ; amt 3 || bring: bight ; exit implied \"side by side\" || throw: @hook", "confidence": "medium", "note": "bare 'throw over the hook' with no object; 'with a bight in each hand' as manner"}
+{"id": "G230", "gold": "pull: end ; exit implied \"tight\" || work: bight ; exit implied \"smooth and snug\" || cut: end", "confidence": "high", "note": ""}
+{"id": "G231", "gold": "repeat: operation @side || draw: end ; exit implied \"taut\" || taper: end || tuck: end", "confidence": "high", "note": ""}
+{"id": "G232", "gold": "pass: turn @yard ; amt 2 || come: @turn || stick: end @turn", "confidence": "low", "note": "descriptive 'is formed by passing...' mixed with imperative 'stick'; gerunds kept as steps"}
+{"id": "G233", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G234", "gold": "take: strand || lay: strand @groove ; exit explicit \"until they meet B and C\" || keep: strand ; exit implied \"tightly twisted\"", "confidence": "medium", "note": "'be sure and keep' kept as a loop; pronoun 'them' resolved to strand"}
+{"id": "G235", "gold": "take: end || pass: end @end || pass: right @left", "confidence": "medium", "note": "elliptical second pass ('the right over and under the left') heads literal"}
+{"id": "G236", "gold": "pass: turn @rod ; amt 2 || pass: bight @lower || reeve: end @it", "confidence": "medium", "note": "elided noun 'the lower' kept as head"}
+{"id": "G237", "gold": "whip: piece || unravel: strand || open: strand", "confidence": "high", "note": ""}
+{"id": "G238", "gold": "fold: strand @A || pass: strand @strand @bight", "confidence": "medium", "note": "'while holding these in place' treated as concurrent, not a loop"}
+{"id": "G239", "gold": "open: strand @seizing || pass: strand", "confidence": "medium", "note": "'below the seizing' treated as locative"}
+{"id": "G240", "gold": "take: strand || cut: yarn ; amt half || make: knot @them || tuck: end @lay", "confidence": "medium", "note": "'in them' locative kept as pronoun"}
+{"id": "G241", "gold": "make: loop ; exit implied \"secure\" || pass: end @loop ; exit explicit \"until the knot is complete\"", "confidence": "medium", "note": "'make X secure' read as result-state exit"}
+{"id": "G242", "gold": "finish: end || secure: end || make: knot || pass: end @strand || trim: end", "confidence": "medium", "note": "'by making overhand knots' counted as its own loop; finish/secure may be one loop"}
+{"id": "G243", "gold": "pass: end @post @ring @object || pass: end @part @post @itself || pass: end @part @loop @one", "confidence": "medium", "note": "elliptical continuations treated as separate pass loops"}
+{"id": "G244", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G245", "gold": "comb: rest, knife", "confidence": "medium", "note": "head 'rest' vs 'yarn'; knife included as tool"}
+{"id": "G246", "gold": "taper: strand ; actor passive", "confidence": "medium", "note": "conditional procedural modal passive"}
+{"id": "G247", "gold": "halve: strand || tuck ; exit explicit \"until the result appears as in Fig. 113\"", "confidence": "high", "note": ""}
+{"id": "G248", "gold": "leave: knot ; exit implied \"slightly open\" ; actor passive || wrap: space, silk ; actor passive", "confidence": "medium", "note": "procedural modal passive; gapped 'should be' for wrap"}
+{"id": "G249", "gold": "hold: rope @hand || fold: strand", "confidence": "high", "note": ""}
+{"id": "G250", "gold": "pass: A @bight || pass: A @bight || draw ; exit implied \"taut\"", "confidence": "medium", "note": "split of 'then over and down through the bight' into a second pass"}
+{"id": "G251", "gold": "-", "confidence": "medium", "note": "descriptive 'you can tie'/'may be formed', not instruction"}
+{"id": "G252", "gold": "take: end || unlay: strand ; amt 1 || place: strand @part ; amt 2", "confidence": "high", "note": ""}
+{"id": "G253", "gold": "turn: bight @one || pass: end @bight @lower", "confidence": "medium", "note": "locative heads for 'what is now the upper bight' / 'the lower'"}
+{"id": "G254", "gold": "stretch: rope ; exit implied \"tight\" || pull: splice ; exit explicit \"until smooth and round\" || pound: splice ; exit explicit \"until smooth and round\" || roll: splice ; exit explicit \"until smooth and round\" || trim: end @rope", "confidence": "medium", "note": "shared 'until' assigned to all three verbs"}
+{"id": "G255", "gold": "pass: bight || run: end @bight @it", "confidence": "high", "note": ""}
+{"id": "G256", "gold": "form: loop @end || slip: end @this @toggle @pin || haul ; exit implied \"taut\" || fasten", "confidence": "medium", "note": "'by half-hitches around standing part' treated as manner, not locative"}
+{"id": "G257", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G258", "gold": "take: yarn ; amt two-thirds || twist: each ; exit implied \"in two\"", "confidence": "medium", "note": "'in two' as result-state exit; amount format"}
+{"id": "G259", "gold": "pass: pin, toggle @eye @loop || pass: this @loop @eye", "confidence": "high", "note": ""}
+{"id": "G260", "gold": "place: end ; exit implied \"together\"", "confidence": "medium", "note": "'together' as result state"}
+{"id": "G261", "gold": "twist: end @turn ; exit explicit \"until the three-strand ring is complete\"", "confidence": "medium", "note": "'continue twisting' lemma twist vs continue"}
+{"id": "G262", "gold": "bring: C @part || bring: A @C @part || bring: B @A @bight", "confidence": "medium", "note": "letter objects; 'In making this knot' framing"}
+{"id": "G263", "gold": "divide: strand || taper: strand || whip: whole, yarn, marline", "confidence": "high", "note": ""}
+{"id": "G264", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G265", "gold": "do: strand", "confidence": "low", "note": "'do the same with' as one loop; trailing participles not split"}
+{"id": "G266", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G267", "gold": "have: stick, object, line", "confidence": "medium", "note": "'have' equipment step counted as instructed loop"}
+{"id": "G268", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G269", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G270", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G271", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G272", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G273", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G274", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G275", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G276", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G277", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G278", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G279", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G280", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G281", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G282", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G283", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G284", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G285", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G286", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G287", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G288", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G289", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G290", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G291", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G292", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G293", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G294", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G295", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G296", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G297", "gold": "-", "confidence": "medium", "note": "descriptive 'may be calculated by multiplying'"}
+{"id": "G298", "gold": "pull: end", "confidence": "medium", "note": "'pull on the free end' object vs PP"}
+{"id": "G299", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G300", "gold": "-", "confidence": "high", "note": ""}
