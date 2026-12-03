@@ -1,0 +1,75 @@
+{"id": "G001", "gold": "hold: side ; actor passive", "confidence": "medium", "note": "\"at right angles to the surface\" treated as manner, not locative"}
+{"id": "G002", "gold": "-", "confidence": "medium", "note": "negated instruction (must not be allowed) treated as no loop"}
+{"id": "G003", "gold": "cover: panel, place ; actor passive", "confidence": "high", "note": ""}
+{"id": "G004", "gold": "keep: brush ; exit implied \"suspended\" ; actor passive", "confidence": "medium", "note": "result-state exit; purpose clause not a loop"}
+{"id": "G005", "gold": "saw: @line ; mod 🙌,👀 ; exit implied \"just to the gage lines\" || chisel: waste ; mod 🙌,👀 ; exit explicit \"until the bottom of the dado is smooth and true\"", "confidence": "medium", "note": "watching is concurrent participle, folded into 👀 mod"}
+{"id": "G006", "gold": "gage: @end @edge ; exit implied \"as far back as the knife lines\"", "confidence": "medium", "note": "end/edges as locatives rather than objects"}
+{"id": "G007", "gold": "lay: work ; exit implied \"flat\" ; actor passive", "confidence": "medium", "note": "purpose clause (flowed on) not a loop"}
+{"id": "G008", "gold": "increase: size ; actor passive", "confidence": "medium", "note": "conditional; \"as the nail comes out\" is timing not exit"}
+{"id": "G009", "gold": "dissolve: chip @water", "confidence": "medium", "note": "\"in water\" as locative vs with-ingredient object"}
+{"id": "G010", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G011", "gold": "cover: knot, shellac || put: coat", "confidence": "high", "note": ""}
+{"id": "G012", "gold": "remove: all, saw ; actor passive", "confidence": "low", "note": "\"saw should be used to remove\": lemma use vs remove ambiguous"}
+{"id": "G013", "gold": "-", "confidence": "medium", "note": "prohibition (do not use) treated as no loop"}
+{"id": "G014", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G015", "gold": "gage: @edge ; exit implied \"to required thickness\" || plane: @line ; exit implied \"to the gage lines\"", "confidence": "medium", "note": "bare verbs with locative/destination only"}
+{"id": "G016", "gold": "place: tool @rack ; exit implied \"in their racks\" ; actor passive", "confidence": "medium", "note": "destination exit"}
+{"id": "G017", "gold": "make: solution, bichromate, water", "confidence": "medium", "note": "ingredient heads in \"of\" phrase counted as objects"}
+{"id": "G018", "gold": "cut: @grain ; actor passive", "confidence": "low", "note": "\"care must be taken\" naming a physical action; from/toward grain as locatives"}
+{"id": "G019", "gold": "reverse: wood ; mod 🙌,👀 ; exit explicit \"until the cross lines are reached\"", "confidence": "medium", "note": "until-clause attached via concurrent \"working\""}
+{"id": "G020", "gold": "determine: size, spacing ; mod 🧠🗯", "confidence": "low", "note": "drawing-layout decision; may not count as physical step"}
+{"id": "G021", "gold": "use: can ; actor passive", "confidence": "low", "note": "equipment advice could be -"}
+{"id": "G022", "gold": "mark: length", "confidence": "high", "note": ""}
+{"id": "G023", "gold": "make: line @piece ; actor passive", "confidence": "medium", "note": "\"across the piece\" taken as directional"}
+{"id": "G024", "gold": "keep: arris ; exit implied \"sharp\" ; actor passive", "confidence": "medium", "note": "could be read as descriptive advice"}
+{"id": "G025", "gold": "turn: crank ; mod 🙌,👀 ; exit explicit \"until the lips of the auger are just ready to cut the surface\"", "confidence": "high", "note": ""}
+{"id": "G026", "gold": "-", "confidence": "medium", "note": "negated instruction treated as no loop"}
+{"id": "G027", "gold": "increase: pressure @edge", "confidence": "medium", "note": "purpose clause \"so as to turn up\" not taken as exit"}
+{"id": "G028", "gold": "examine: tool ; mod 👀 || replace: tool", "confidence": "medium", "note": "\"being careful to replace\" taken as separate step, not concurrent"}
+{"id": "G029", "gold": "take: revolution ; amt half || move: brace", "confidence": "medium", "note": "\"before proceeding again\" not a separate loop"}
+{"id": "G030", "gold": "-", "confidence": "medium", "note": "illustrative example, not a physical step"}
+{"id": "G031", "gold": "test: side, edge ; mod 👀 ; exit implied \"to see that they are cut straight\"", "confidence": "medium", "note": "sense-word exit"}
+{"id": "G032", "gold": "-", "confidence": "high", "note": "cross-reference"}
+{"id": "G033", "gold": "apply: filler, brush ; actor passive || dry: filler ; exit implied \"twenty-four hours\" ; actor passive", "confidence": "medium", "note": "\"may be sanded\" treated as descriptive modal; duration bare -> implied"}
+{"id": "G034", "gold": "keep: side ; exit implied \"parallel with the edge\"", "confidence": "medium", "note": "result-state exit"}
+{"id": "G035", "gold": "whet: bevel ; exit implied \"just enough to turn the edge back on the flat side\" || try", "confidence": "medium", "note": "bare verb \"try\" as loop"}
+{"id": "G036", "gold": "clean: pumice, sponge, skin", "confidence": "high", "note": ""}
+{"id": "G037", "gold": "rub: sandpaper @grain ; mod 🙌,👀 ; exit implied \"only long enough to smooth the piece and to bring out the grain clearly\" ; actor passive", "confidence": "medium", "note": "\"along the grain\" as directional; second clause folded into exit"}
+{"id": "G038", "gold": "true: surface || smooth: surface || put: mark", "confidence": "medium", "note": "coordinated verbs split into two loops"}
+{"id": "G039", "gold": "remove: wood @mortise ; actor passive", "confidence": "medium", "note": "purpose clause not taken as exit"}
+{"id": "G040", "gold": "observe: ring ; mod 👀", "confidence": "medium", "note": "pure observation step"}
+{"id": "G041", "gold": "stand: @bench || avoid: position", "confidence": "low", "note": "posture instructions; \"avoid\" is quasi-negative"}
+{"id": "G042", "gold": "test: @point ; mod 👀 ; exit implied \"to show fully the condition of the edge\"", "confidence": "medium", "note": "objectless test"}
+{"id": "G043", "gold": "replace: varnish @can", "confidence": "medium", "note": "\"by wiping the bristles\" treated as means of same loop, not separate"}
+{"id": "G044", "gold": "hold: piece @light || close: eye ; amt 1 || sight ; mod 👀", "confidence": "medium", "note": "\"toward the light\" directional; bare \"sight\""}
+{"id": "G045", "gold": "hold: edge", "confidence": "medium", "note": "absolute \"flat side down\" not a separate loop"}
+{"id": "G046", "gold": "mark: part, number, letter", "confidence": "medium", "note": "conditional; \"as soon as fitted\" timing not exit"}
+{"id": "G047", "gold": "hold: tool", "confidence": "high", "note": ""}
+{"id": "G048", "gold": "revolve: crank ; exit explicit \"until the bit is firmly held\"", "confidence": "high", "note": ""}
+{"id": "G049", "gold": "hold: thumb @board ; actor passive || press: blade @thumb ; actor passive", "confidence": "medium", "note": "\"against it\" resolved to thumb"}
+{"id": "G050", "gold": "-", "confidence": "low", "note": "general usage statement; could be use: board ; actor passive"}
+{"id": "G051", "gold": "plane: edge, jointer ; actor passive", "confidence": "medium", "note": "\"should be used for planing\": use vs plane lemma"}
+{"id": "G052", "gold": "stand: rule @edge ; actor passive", "confidence": "medium", "note": "negated first half dropped"}
+{"id": "G053", "gold": "get: shaving", "confidence": "medium", "note": "\"strive to\" imperative; full length not taken as exit"}
+{"id": "G054", "gold": "-", "confidence": "medium", "note": "ask instructor is not a physical step"}
+{"id": "G055", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G056", "gold": "make: line ; actor passive", "confidence": "medium", "note": "could be advice"}
+{"id": "G057", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G058", "gold": "hold: beam @side @edge ; actor passive", "confidence": "medium", "note": ""}
+{"id": "G059", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G060", "gold": "-", "confidence": "high", "note": "descriptive process passive"}
+{"id": "G061", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G062", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G063", "gold": "-", "confidence": "high", "note": "advice statement (it is safer to)"}
+{"id": "G064", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G065", "gold": "-", "confidence": "medium", "note": "advice statement (better practice)"}
+{"id": "G066", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G067", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G068", "gold": "square: member ; exit implied \"to size\" || groove: front, side", "confidence": "medium", "note": "purpose \"to receive the drawer bottom\" not exit"}
+{"id": "G069", "gold": "raise: handle ; mod 🙌,👀 ; exit explicit \"until the oil is expelled from under the cutting edge\"", "confidence": "high", "note": ""}
+{"id": "G070", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G071", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G072", "gold": "-", "confidence": "high", "note": "heading + cross-reference"}
+{"id": "G073", "gold": "-", "confidence": "medium", "note": "descriptive indicative passive (is ground)"}
+{"id": "G074", "gold": "-", "confidence": "high", "note": ""}
+{"id": "G075", "gold": "-", "confidence": "high", "note": ""}

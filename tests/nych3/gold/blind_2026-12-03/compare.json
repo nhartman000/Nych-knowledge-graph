@@ -1,0 +1,3002 @@
+[
+ {
+  "id": "G001",
+  "domain": "craft.woodworking",
+  "sentence": "The sides of the blade must be held at right angles to the surface of the wood.",
+  "earlier": "hold: side @surface ; actor passive",
+  "blind": "hold: side ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "\"at right angles to the surface\" treated as manner, not locative",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G002",
+  "domain": "craft.woodworking",
+  "sentence": "In free end planing, the cutting edge must not be allowed to reach the farther corner or the corner will be broken off.",
+  "earlier": "reach: edge @corner ; actor passive",
+  "blind": "-",
+  "blind_confidence": "medium",
+  "blind_note": "negated instruction (must not be allowed) treated as no loop",
+  "kind": "loop vs no loop"
+ },
+ {
+  "id": "G003",
+  "domain": "craft.woodworking",
+  "sentence": "Panels and sunk places should be covered first.",
+  "earlier": "cover: panel, place ; actor passive",
+  "blind": "cover: panel, place ; actor passive",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G004",
+  "domain": "craft.woodworking",
+  "sentence": "Brushes that are used from day to day should be kept suspended, when not in use, as in Fig. 240, so that their bristles shall be kept moist, without their touching the bottom of the bucket or can.",
+  "earlier": "keep: brush ; actor passive",
+  "blind": "keep: brush ; exit implied \"suspended\" ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "result-state exit; purpose clause not a loop",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G005",
+  "domain": "craft.woodworking",
+  "sentence": "Saw down just to the gage lines, watching both edges that the kerfs be not made too deep. (7) Chisel out the waste until the bottom of the dado is smooth and true.",
+  "earlier": "saw: @line ; mod 🙌,👀 ; exit implied \"to the gage lines\" || chisel: waste ; mod 🙌,👀 ; exit explicit \"until the bottom of the dado is smooth and true\"",
+  "blind": "saw: @line ; mod 🙌,👀 ; exit implied \"just to the gage lines\" || chisel: waste ; mod 🙌,👀 ; exit explicit \"until the bottom of the dado is smooth and true\"",
+  "blind_confidence": "medium",
+  "blind_note": "watching is concurrent participle, folded into 👀 mod",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G006",
+  "domain": "craft.woodworking",
+  "sentence": "Gage on the end and the two edges as far back as the knife lines.",
+  "earlier": "gage: @end @edge ; exit implied \"as far back as the knife lines\"",
+  "blind": "gage: @end @edge ; exit implied \"as far back as the knife lines\"",
+  "blind_confidence": "medium",
+  "blind_note": "end/edges as locatives rather than objects",
+  "kind": "agree"
+ },
+ {
+  "id": "G007",
+  "domain": "craft.woodworking",
+  "sentence": "Wherever possible the work should be laid flat so that the liquid may be flowed on horizontally.",
+  "earlier": "lay: work ; actor passive",
+  "blind": "lay: work ; exit implied \"flat\" ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "purpose clause (flowed on) not a loop",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G008",
+  "domain": "craft.woodworking",
+  "sentence": "If the nail is a long one, the size of the block used should be increased as the nail comes out, that the nail may not be bent.",
+  "earlier": "increase: size ; actor passive",
+  "blind": "increase: size ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "conditional; \"as the nail comes out\" is timing not exit",
+  "kind": "agree"
+ },
+ {
+  "id": "G009",
+  "domain": "craft.woodworking",
+  "sentence": "To prepare glue, dissolve the dry chips in water.",
+  "earlier": "dissolve: chip @water",
+  "blind": "dissolve: chip @water",
+  "blind_confidence": "medium",
+  "blind_note": "\"in water\" as locative vs with-ingredient object",
+  "kind": "agree"
+ },
+ {
+  "id": "G010",
+  "domain": "craft.woodworking",
+  "sentence": "Oil causes gloss, turpentine causes a dull or flat effect.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G011",
+  "domain": "craft.woodworking",
+  "sentence": "In painting, (1) Cover the knots with shellac, or the oil of the paint will be absorbed thru two or three coats and a discoloration result. (2) Put on a prime coat.",
+  "earlier": "cover: knot, shellac || put: coat",
+  "blind": "cover: knot, shellac || put: coat",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G012",
+  "domain": "craft.woodworking",
+  "sentence": "If the waste stock is over one-eighth of an inch the saw should be used to remove all but a thirty-second of an inch before beginning to plane.",
+  "earlier": "use: saw ; actor passive",
+  "blind": "remove: all, saw ; actor passive",
+  "blind_confidence": "low",
+  "blind_note": "\"saw should be used to remove\": lemma use vs remove ambiguous",
+  "kind": "different actions"
+ },
+ {
+  "id": "G013",
+  "domain": "craft.woodworking",
+  "sentence": "Do not use a good auger bit where there is any danger of its striking nails or other metal.",
+  "earlier": "use: bit",
+  "blind": "-",
+  "blind_confidence": "medium",
+  "blind_note": "prohibition (do not use) treated as no loop",
+  "kind": "loop vs no loop"
+ },
+ {
+  "id": "G014",
+  "domain": "craft.woodworking",
+  "sentence": "Care must be taken that the turpentine shall not catch fire.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G015",
+  "domain": "craft.woodworking",
+  "sentence": "Gage to required thickness on both edges from the face side; plane to the gage lines.",
+  "earlier": "gage: @thickness @edge @side ; exit implied \"to required thickness\" || plane: @line ; exit implied \"to the gage lines\"",
+  "blind": "gage: @edge ; exit implied \"to required thickness\" || plane: @line ; exit implied \"to the gage lines\"",
+  "blind_confidence": "medium",
+  "blind_note": "bare verbs with locative/destination only",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G016",
+  "domain": "craft.woodworking",
+  "sentence": "Tools that are not in immediate use should be placed in their racks that they may not be injured or cause injury to the worker.",
+  "earlier": "place: tool @rack ; exit implied \"in their racks\" ; actor passive",
+  "blind": "place: tool @rack ; exit implied \"in their racks\" ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "destination exit",
+  "kind": "agree"
+ },
+ {
+  "id": "G017",
+  "domain": "craft.woodworking",
+  "sentence": "Walnut: Make a strong solution of powdered bichromate of potash and hot water.",
+  "earlier": "make: solution",
+  "blind": "make: solution, bichromate, water",
+  "blind_confidence": "medium",
+  "blind_note": "ingredient heads in \"of\" phrase counted as objects",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G018",
+  "domain": "craft.woodworking",
+  "sentence": "—Whether cutting with the grain or across the grain, care must be taken in oblique and curved line paring to cut from the straight grain toward the end grain.",
+  "earlier": "cut: @grain ; actor passive",
+  "blind": "cut: @grain ; actor passive",
+  "blind_confidence": "low",
+  "blind_note": "\"care must be taken\" naming a physical action; from/toward grain as locatives",
+  "kind": "agree"
+ },
+ {
+  "id": "G019",
+  "domain": "craft.woodworking",
+  "sentence": "Reverse the wood several times, working down one side then the other until the cross lines are reached.",
+  "earlier": "reverse: wood ; exit explicit \"until the cross lines are reached\"",
+  "blind": "reverse: wood ; mod 🙌,👀 ; exit explicit \"until the cross lines are reached\"",
+  "blind_confidence": "medium",
+  "blind_note": "until-clause attached via concurrent \"working\"",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G020",
+  "domain": "craft.woodworking",
+  "sentence": "(1) Determine the size and spacings of the views so that the parts of the drawings may be properly placed.",
+  "earlier": "determine: size, spacing ; mod 🧠🗯",
+  "blind": "determine: size, spacing ; mod 🧠🗯",
+  "blind_confidence": "low",
+  "blind_note": "drawing-layout decision; may not count as physical step",
+  "kind": "agree"
+ },
+ {
+  "id": "G021",
+  "domain": "craft.woodworking",
+  "sentence": "Since alcohol evaporates rapidly, shellac cans with cone tops should be used or, better, a can in which the brush handle may extend through the top.",
+  "earlier": "use: can ; actor passive",
+  "blind": "use: can ; actor passive",
+  "blind_confidence": "low",
+  "blind_note": "equipment advice could be -",
+  "kind": "agree"
+ },
+ {
+  "id": "G022",
+  "domain": "craft.woodworking",
+  "sentence": "Mark off the length of the piece of wood required.",
+  "earlier": "mark: length",
+  "blind": "mark: length",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G023",
+  "domain": "craft.woodworking",
+  "sentence": "A light, firm line should be made the first time across the piece.",
+  "earlier": "make: line ; actor passive",
+  "blind": "make: line @piece ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "\"across the piece\" taken as directional",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G024",
+  "domain": "craft.woodworking",
+  "sentence": "The arrises should be kept sharp unless on a table leg, arm of a chair or something similar, in which the sharp arrises would be likely to injure the hand or become splintered through usage.",
+  "earlier": "keep: arrise ; actor passive",
+  "blind": "keep: arris ; exit implied \"sharp\" ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "could be read as descriptive advice",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G025",
+  "domain": "craft.woodworking",
+  "sentence": "—When it is desired to bore to a given depth, turn the crank of the brace until the lips of the auger are just ready to cut the surface.",
+  "earlier": "turn: crank ; exit explicit \"until the lips of the auger are just ready to cut the surface\"",
+  "blind": "turn: crank ; mod 🙌,👀 ; exit explicit \"until the lips of the auger are just ready to cut the surface\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G026",
+  "domain": "craft.woodworking",
+  "sentence": "—Except in rough work, the nail should not be driven entirely in with the hammer or the wood will be marred.",
+  "earlier": "drive: nail, hammer ; actor passive",
+  "blind": "-",
+  "blind_confidence": "medium",
+  "blind_note": "negated instruction treated as no loop",
+  "kind": "loop vs no loop"
+ },
+ {
+  "id": "G027",
+  "domain": "craft.woodworking",
+  "sentence": "In whetting, increase the pressure on the edges alternately so as to turn up a heavier feather edge there than in the middle, thus rounding the whole end very slightly.",
+  "earlier": "increase: pressure @edge",
+  "blind": "increase: pressure @edge",
+  "blind_confidence": "medium",
+  "blind_note": "purpose clause \"so as to turn up\" not taken as exit",
+  "kind": "agree"
+ },
+ {
+  "id": "G028",
+  "domain": "craft.woodworking",
+  "sentence": "Examine the tool often, being careful to replace it each time as nearly as possible at the same angle.",
+  "earlier": "examine: tool ; mod 👀²",
+  "blind": "examine: tool ; mod 👀 || replace: tool",
+  "blind_confidence": "medium",
+  "blind_note": "\"being careful to replace\" taken as separate step, not concurrent",
+  "kind": "different actions"
+ },
+ {
+  "id": "G029",
+  "domain": "craft.woodworking",
+  "sentence": "To avoid its jumping entirely out and marring the wood, take but half a revolution at a time, then move the brace backward slightly before proceeding again.",
+  "earlier": "take: revolution ; amt 1/2 || move: brace",
+  "blind": "take: revolution ; amt half || move: brace",
+  "blind_confidence": "medium",
+  "blind_note": "\"before proceeding again\" not a separate loop",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G030",
+  "domain": "craft.woodworking",
+  "sentence": "To illustrate, take the hammer handle, Fig. 116.",
+  "earlier": "take: handle",
+  "blind": "-",
+  "blind_confidence": "medium",
+  "blind_note": "illustrative example, not a physical step",
+  "kind": "loop vs no loop"
+ },
+ {
+  "id": "G031",
+  "domain": "craft.woodworking",
+  "sentence": "Test the sides of the mortise with a straight edge—the blade of the chisel makes a good one—to see that they are cut straight.",
+  "earlier": "test: side, edge ; mod 👀²",
+  "blind": "test: side, edge ; mod 👀 ; exit implied \"to see that they are cut straight\"",
+  "blind_confidence": "medium",
+  "blind_note": "sense-word exit",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G032",
+  "domain": "craft.woodworking",
+  "sentence": "Test the bottom as shown in Fig. 146.",
+  "earlier": "test: bottom ; mod 👀²",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "cross-reference",
+  "kind": "loop vs no loop"
+ },
+ {
+  "id": "G033",
+  "domain": "craft.woodworking",
+  "sentence": "Liquid filler should be applied evenly with a brush and allowed to dry twenty-four hours, after which it may be sanded smooth with No. 00 paper.",
+  "earlier": "apply: filler, brush ; actor passive || dry: ; exit implied \"twenty-four hours\" ; actor passive",
+  "blind": "apply: filler, brush ; actor passive || dry: filler ; exit implied \"twenty-four hours\" ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "\"may be sanded\" treated as descriptive modal; duration bare -> implied",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G034",
+  "domain": "craft.woodworking",
+  "sentence": "Keep the sides of the plane parallel with the edge so as to get the full benefit of the length of the plane.",
+  "earlier": "keep: side",
+  "blind": "keep: side ; exit implied \"parallel with the edge\"",
+  "blind_confidence": "medium",
+  "blind_note": "result-state exit",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G035",
+  "domain": "craft.woodworking",
+  "sentence": "If the first attempt does not remove it, whet the bevel just enough to turn the edge back on the flat side and try again.",
+  "earlier": "whet: bevel",
+  "blind": "whet: bevel ; exit implied \"just enough to turn the edge back on the flat side\" || try",
+  "blind_confidence": "medium",
+  "blind_note": "bare verb \"try\" as loop",
+  "kind": "different actions"
+ },
+ {
+  "id": "G036",
+  "domain": "craft.woodworking",
+  "sentence": "Use a wet sponge and chamois skin to clean off the pumice.",
+  "earlier": "clean: pumice, sponge, skin",
+  "blind": "clean: pumice, sponge, skin",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G037",
+  "domain": "craft.woodworking",
+  "sentence": "The sandpaper should be rubbed along the grain and the rubbing should proceed only long enough to smooth the piece and to bring out the grain clearly.",
+  "earlier": "rub: sandpaper @grain ; actor passive",
+  "blind": "rub: sandpaper @grain ; mod 🙌,👀 ; exit implied \"only long enough to smooth the piece and to bring out the grain clearly\" ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "\"along the grain\" as directional; second clause folded into exit",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G038",
+  "domain": "craft.woodworking",
+  "sentence": "True and smooth a broad surface; put on a face mark.",
+  "earlier": "true: surface || smooth: surface || put: mark",
+  "blind": "true: surface || smooth: surface || put: mark",
+  "blind_confidence": "medium",
+  "blind_note": "coordinated verbs split into two loops",
+  "kind": "agree"
+ },
+ {
+  "id": "G039",
+  "domain": "craft.woodworking",
+  "sentence": "With a lock such as the box lock, Fig. 192, sufficient wood must be removed from the mortise so that the bolt may act properly before the plate is screwed fast.",
+  "earlier": "remove: wood @mortise ; actor passive",
+  "blind": "remove: wood @mortise ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "purpose clause not taken as exit",
+  "kind": "agree"
+ },
+ {
+  "id": "G040",
+  "domain": "craft.woodworking",
+  "sentence": "Observe the rings of growth.",
+  "earlier": "observe: ring ; mod 👀²",
+  "blind": "observe: ring ; mod 👀",
+  "blind_confidence": "medium",
+  "blind_note": "pure observation step",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G041",
+  "domain": "craft.woodworking",
+  "sentence": "When using the plane, stand with the right side to the bench; avoid a stooping position.",
+  "earlier": "stand: @bench || avoid: position",
+  "blind": "stand: @bench || avoid: position",
+  "blind_confidence": "low",
+  "blind_note": "posture instructions; \"avoid\" is quasi-negative",
+  "kind": "agree"
+ },
+ {
+  "id": "G042",
+  "domain": "craft.woodworking",
+  "sentence": "Also test at a sufficient number of points to show fully the condition of the edge.",
+  "earlier": "test: @point ; mod 👀²",
+  "blind": "test: @point ; mod 👀 ; exit implied \"to show fully the condition of the edge\"",
+  "blind_confidence": "medium",
+  "blind_note": "objectless test",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G043",
+  "domain": "craft.woodworking",
+  "sentence": "Replace the varnish in the can by wiping the bristles on the wire of the can.",
+  "earlier": "replace: varnish @can || wipe: bristle @wire",
+  "blind": "replace: varnish @can",
+  "blind_confidence": "medium",
+  "blind_note": "\"by wiping the bristles\" treated as means of same loop, not separate",
+  "kind": "different actions"
+ },
+ {
+  "id": "G044",
+  "domain": "craft.woodworking",
+  "sentence": "Before beginning to plane hold the piece toward the light, close one eye and sight as in Fig. 57.",
+  "earlier": "hold: piece @light || close: eye ; amt 1 || sight: ; mod 👀",
+  "blind": "hold: piece @light || close: eye ; amt 1 || sight ; mod 👀",
+  "blind_confidence": "medium",
+  "blind_note": "\"toward the light\" directional; bare \"sight\"",
+  "kind": "agree"
+ },
+ {
+  "id": "G045",
+  "domain": "craft.woodworking",
+  "sentence": "To do this hold the cutting edge obliquely to the grain, the flat side of the chisel down.",
+  "earlier": "hold: edge @grain",
+  "blind": "hold: edge",
+  "blind_confidence": "medium",
+  "blind_note": "absolute \"flat side down\" not a separate loop",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G046",
+  "domain": "craft.woodworking",
+  "sentence": "Where several joints of a similar size and kind are to be fitted, mark the different parts to each joint with the same number or letter as soon as fitted that no other member may be fitted to either of these.",
+  "earlier": "mark: part @joint",
+  "blind": "mark: part, number, letter",
+  "blind_confidence": "medium",
+  "blind_note": "conditional; \"as soon as fitted\" timing not exit",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G047",
+  "domain": "craft.woodworking",
+  "sentence": "In sharpening, hold the tool at right angles to the edge of the stone, instead of parallel as with the chisel.",
+  "earlier": "hold: tool @edge",
+  "blind": "hold: tool",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G048",
+  "domain": "craft.woodworking",
+  "sentence": "Still firmly holding the brace, revolve the crank in the opposite direction until the bit is firmly held.",
+  "earlier": "revolve: crank ; exit explicit \"until the bit is firmly held\"",
+  "blind": "revolve: crank ; exit explicit \"until the bit is firmly held\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G049",
+  "domain": "craft.woodworking",
+  "sentence": "The thumb should be held firmly on the board and the blade of the saw should be pressed lightly against it.",
+  "earlier": "hold: thumb @board ; actor passive || press: blade ; actor passive",
+  "blind": "hold: thumb @board ; actor passive || press: blade @thumb ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "\"against it\" resolved to thumb",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G050",
+  "domain": "craft.woodworking",
+  "sentence": "Chisel boards are to protect the top from any accidental cuts and should always be used for that purpose.",
+  "earlier": "use: board ; actor passive",
+  "blind": "-",
+  "blind_confidence": "low",
+  "blind_note": "general usage statement; could be use: board ; actor passive",
+  "kind": "loop vs no loop"
+ },
+ {
+  "id": "G051",
+  "domain": "craft.woodworking",
+  "sentence": "The jointer should be used for planing the edges.",
+  "earlier": "use: jointer ; actor passive",
+  "blind": "plane: edge, jointer ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "\"should be used for planing\": use vs plane lemma",
+  "kind": "different actions"
+ },
+ {
+  "id": "G052",
+  "domain": "craft.woodworking",
+  "sentence": "The rule should not be laid flat on the surface to be measured but should be stood on edge so that the knife point can be made to touch the divisions on the rule and the wood at the same time.",
+  "earlier": "lay: rule @surface ; actor passive || stand: rule @edge ; actor passive",
+  "blind": "stand: rule @edge ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "negated first half dropped",
+  "kind": "different actions"
+ },
+ {
+  "id": "G053",
+  "domain": "craft.woodworking",
+  "sentence": "Strive to get shavings the full length of the piece, especially on the last few strokes.",
+  "earlier": "get: shaving",
+  "blind": "get: shaving",
+  "blind_confidence": "medium",
+  "blind_note": "\"strive to\" imperative; full length not taken as exit",
+  "kind": "agree"
+ },
+ {
+  "id": "G054",
+  "domain": "craft.woodworking",
+  "sentence": "If you find you cannot true this first surface without getting the piece within one-sixteenth of an inch of the thickness required, ask your instructor to show you where the trouble lies.",
+  "earlier": "ask: instructor",
+  "blind": "-",
+  "blind_confidence": "medium",
+  "blind_note": "ask instructor is not a physical step",
+  "kind": "loop vs no loop"
+ },
+ {
+  "id": "G055",
+  "domain": "craft.woodworking",
+  "sentence": "Oil stains, like water stains, are often used to stain wood before filling.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G056",
+  "domain": "craft.woodworking",
+  "sentence": "Pencil lines should be carefully made, however.",
+  "earlier": "make: line ; actor passive",
+  "blind": "make: line ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "could be advice",
+  "kind": "agree"
+ },
+ {
+  "id": "G057",
+  "domain": "craft.woodworking",
+  "sentence": "Varnish applied to the bare wood has a tendency to darken and discolor it.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G058",
+  "domain": "craft.woodworking",
+  "sentence": "In testing edges or ends for squareness, the beam should be held, as in lining, firmly either against the face side or the face edge.",
+  "earlier": "hold: beam @side ; actor passive",
+  "blind": "hold: beam @side @edge ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G059",
+  "domain": "craft.woodworking",
+  "sentence": "Even without a teacher a bright boy, by following this book faithfully, may acquire considerable skill.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G060",
+  "domain": "craft.woodworking",
+  "sentence": "When fully purified, which is done by melting and straining, it is spread out and is known as shellac.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "descriptive process passive",
+  "kind": "agree"
+ },
+ {
+  "id": "G061",
+  "domain": "craft.woodworking",
+  "sentence": "The coming of spring with its increase of heat and light, causes the tree to begin to take on new life; that is, the sap begins to circulate.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G062",
+  "domain": "craft.woodworking",
+  "sentence": "The long arm is called the blade and the short one the tongue.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G063",
+  "domain": "craft.woodworking",
+  "sentence": "It is safer to set the gage with the rule by measuring the distance from the spur to the gage block.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "advice statement (it is safer to)",
+  "kind": "agree"
+ },
+ {
+  "id": "G064",
+  "domain": "craft.woodworking",
+  "sentence": "Fig. 36.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G065",
+  "domain": "craft.woodworking",
+  "sentence": "Where the dado is to be cut on a piece narrow enough that the saw may be made to follow the line accurately, it is considered better practice to saw accurately to the line.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "medium",
+  "blind_note": "advice statement (better practice)",
+  "kind": "agree"
+ },
+ {
+  "id": "G066",
+  "domain": "craft.woodworking",
+  "sentence": "—The miter joint is subject to various modifications.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G067",
+  "domain": "craft.woodworking",
+  "sentence": "Fig. 162.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G068",
+  "domain": "craft.woodworking",
+  "sentence": "—(1) Square the different members to size. (2) Groove the front and sides of the drawer to receive the drawer bottom.",
+  "earlier": "square: member ; exit implied \"to size\" || groove: front, side",
+  "blind": "square: member ; exit implied \"to size\" || groove: front, side",
+  "blind_confidence": "medium",
+  "blind_note": "purpose \"to receive the drawer bottom\" not exit",
+  "kind": "agree"
+ },
+ {
+  "id": "G069",
+  "domain": "craft.woodworking",
+  "sentence": "Gradually raise the handle of the tool until the oil is expelled from under the cutting edge; it is then in position.",
+  "earlier": "raise: handle ; exit explicit \"until the oil is expelled from under the cutting edge\"",
+  "blind": "raise: handle ; mod 🙌,👀 ; exit explicit \"until the oil is expelled from under the cutting edge\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G070",
+  "domain": "craft.woodworking",
+  "sentence": "Fig. 123.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G071",
+  "domain": "craft.woodworking",
+  "sentence": "Pencil and knife.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G072",
+  "domain": "craft.woodworking",
+  "sentence": "Chapter V, Section 47. (10) Test as shown in Fig. 149.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "heading + cross-reference",
+  "kind": "agree"
+ },
+ {
+  "id": "G073",
+  "domain": "craft.woodworking",
+  "sentence": "Where a full equipment of planes is at hand, the plane-iron of the jack-plane is ground slightly rounding as is shown in Fig. 50 A.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "medium",
+  "blind_note": "descriptive indicative passive (is ground)",
+  "kind": "agree"
+ },
+ {
+  "id": "G074",
+  "domain": "craft.woodworking",
+  "sentence": "Chapter V, Section 47.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G075",
+  "domain": "craft.woodworking",
+  "sentence": "Elementary Cabinet Work.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G076",
+  "domain": "cooking",
+  "sentence": "Mix with a small quantity of Mayonnaise Dressing and arrange in nests of lettuce leaves.",
+  "earlier": "mix: dressing || arrange: @nest",
+  "blind": "mix: dressing || arrange @nest",
+  "blind_confidence": "medium",
+  "blind_note": "'small quantity' not encoded as amt",
+  "kind": "agree"
+ },
+ {
+  "id": "G077",
+  "domain": "cooking",
+  "sentence": "Melt two squares Baker’s chocolate, by placing in a small saucepan set in a larger saucepan of boiling water, and pour hot custard slowly on chocolate; then cool before adding cream.",
+  "earlier": "melt: chocolate ; amt 2 square || pour: custard @chocolate ; exit implied \"on chocolate\" || cool:",
+  "blind": "melt: chocolate ; amt 2 square || pour: custard @chocolate || cool || add: cream",
+  "blind_confidence": "medium",
+  "blind_note": "'by placing in saucepan' treated as means, not loop; 'before adding cream' counted as a step",
+  "kind": "different actions"
+ },
+ {
+  "id": "G078",
+  "domain": "cooking",
+  "sentence": "Pour over all white sauce to which grated Parmesan cheese has been added.",
+  "earlier": "pour: sauce",
+  "blind": "pour: sauce",
+  "blind_confidence": "medium",
+  "blind_note": "'over all' not taken as locative",
+  "kind": "agree"
+ },
+ {
+  "id": "G079",
+  "domain": "cooking",
+  "sentence": "Follow recipe for Currant Jelly, using blackberries in place of currants.",
+  "earlier": "follow: recipe",
+  "blind": "follow: recipe",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G080",
+  "domain": "cooking",
+  "sentence": "Shape as finger rolls, and place close together on a buttered sheet in parallel rows, two inches apart; let rise again and bake twenty minutes.",
+  "earlier": "shape: @roll || place: @sheet || rise: || bake: ; exit implied \"twenty minutes\"",
+  "blind": "shape || place @sheet || rise || bake ; exit implied \"twenty minutes\"",
+  "blind_confidence": "medium",
+  "blind_note": "'in parallel rows' treated as manner, not @",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G081",
+  "domain": "cooking",
+  "sentence": "Clean and wash calf’s head; soak one hour in cold water to cover.",
+  "earlier": "clean: head || wash: head || soak: @water ; exit implied \"one hour\"",
+  "blind": "clean: head || wash: head || soak @water ; exit implied \"one hour\"",
+  "blind_confidence": "medium",
+  "blind_note": "soak object implicit; 'in cold water' as locative",
+  "kind": "agree"
+ },
+ {
+  "id": "G082",
+  "domain": "cooking",
+  "sentence": "Turn into small, slightly buttered moulds, put in a pan, half surround with hot water, cover with buttered paper, and bake twenty minutes in a moderate oven.",
+  "earlier": "turn: @mould ; exit implied \"into moulds\" || put: @pan || surround: water || cover: paper || bake: @oven ; exit implied \"twenty minutes\"",
+  "blind": "turn @mould ; exit implied \"into small, slightly buttered moulds\" || put @pan || surround: water || cover: paper || bake @oven ; exit implied \"twenty minutes\"",
+  "blind_confidence": "medium",
+  "blind_note": "destination exit tier applied to transfer verbs with into-PP",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G083",
+  "domain": "cooking",
+  "sentence": "Slip from spoon into boiling water, and cook eight minutes.",
+  "earlier": "slip: @water ; exit implied \"into boiling water\" || cook: ; exit implied \"eight minutes\"",
+  "blind": "slip @spoon @water ; exit implied \"into boiling water\" || cook ; exit implied \"eight minutes\"",
+  "blind_confidence": "medium",
+  "blind_note": "destination exit tier",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G084",
+  "domain": "cooking",
+  "sentence": "Mix ingredients in order given, and bake in deep cake pan fifty minutes.",
+  "earlier": "mix: ingredient || bake: @pan ; exit implied \"fifty minutes\"",
+  "blind": "mix: ingredient || bake @pan ; exit implied \"fifty minutes\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G085",
+  "domain": "cooking",
+  "sentence": "Cut a slice from root end of onion, draw back the skin, and press onion on a coarse grater, working with a rotary motion.",
+  "earlier": "cut: slice @end || draw: skin || press: onion @grater",
+  "blind": "cut: slice @end || draw: skin || press: onion @grater",
+  "blind_confidence": "medium",
+  "blind_note": "'from root end' as directional @; rotary-motion participle not a loop",
+  "kind": "agree"
+ },
+ {
+  "id": "G086",
+  "domain": "cooking",
+  "sentence": "Add brains, and drop mixture by spoonfuls into greased muffin rings, placed in a frying-pan in which there is a generous supply of hot lard.",
+  "earlier": "add: brain || drop: mixture @ring ; exit implied \"into greased muffin rings\"",
+  "blind": "add: brain || drop: mixture @ring ; exit implied \"into greased muffin rings\"",
+  "blind_confidence": "medium",
+  "blind_note": "destination exit tier",
+  "kind": "agree"
+ },
+ {
+  "id": "G087",
+  "domain": "cooking",
+  "sentence": "Wipe damsons with a piece of cheese-cloth wrung out of cold water, and prick each fruit five or six times, using a large needle; then weigh.",
+  "earlier": "wipe: damson, cheese-cloth || prick: fruit, needle || weigh:",
+  "blind": "wipe: damson, cheese-cloth || prick: fruit, needle || weigh",
+  "blind_confidence": "medium",
+  "blind_note": "tool head lemma (piece vs cheese-cloth); 'five or six times' not object amt",
+  "kind": "agree"
+ },
+ {
+  "id": "G088",
+  "domain": "cooking",
+  "sentence": "Make a custard of first four ingredients; strain, cool, add cream, and freeze to a mush.",
+  "earlier": "make: custard || strain: || cool: || add: cream || freeze: ; exit implied \"to a mush\"",
+  "blind": "make: custard || strain || cool || add: cream || freeze ; exit implied \"to a mush\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G089",
+  "domain": "cooking",
+  "sentence": "Mix one teaspoon finely chopped shallot, three-fourths teaspoon salt, one-eighth teaspoon paprika, two tablespoons lemon juice, and four tablespoons olive oil.",
+  "earlier": "mix: shallot, salt, paprika, juice, oil ; amt 1 teaspoon, 3/4 teaspoon, 1/8 teaspoon, 2 tablespoon, 4 tablespoon",
+  "blind": "mix: shallot, salt, paprika, juice, oil ; amt 1 teaspoon, 3/4 teaspoon, 1/8 teaspoon, 2 tablespoon, 4 tablespoon",
+  "blind_confidence": "medium",
+  "blind_note": "amt formatting of fractions uncertain",
+  "kind": "agree"
+ },
+ {
+  "id": "G090",
+  "domain": "cooking",
+  "sentence": "Prepare mushrooms as for Stewed Mushrooms.",
+  "earlier": "prepare: mushroom",
+  "blind": "prepare: mushroom",
+  "blind_confidence": "medium",
+  "blind_note": "near cross-reference ('as for Stewed Mushrooms') but names a physical step",
+  "kind": "agree"
+ },
+ {
+  "id": "G091",
+  "domain": "cooking",
+  "sentence": "Dip each in thick cream, roll in flour, and sauté in lard three minutes.",
+  "earlier": "dip: @cream || roll: @flour || sauté: @lard ; exit implied \"three minutes\"",
+  "blind": "dip @cream || roll @flour || saute @lard ; exit implied \"three minutes\"",
+  "blind_confidence": "medium",
+  "blind_note": "'each' pronoun object dropped; media treated as locatives",
+  "kind": "different actions"
+ },
+ {
+  "id": "G092",
+  "domain": "cooking",
+  "sentence": "Put in a baking-dish, cover with crumbs, and bake twenty minutes.",
+  "earlier": "put: @dish || cover: crumb || bake: ; exit implied \"twenty minutes\"",
+  "blind": "put @baking-dish || cover: crumb || bake ; exit implied \"twenty minutes\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G093",
+  "domain": "cooking",
+  "sentence": "If mixture around edge of pan is cooked before that in the centre, pan should be removed from oven, cooked part cut off, and remainder returned to oven to finish cooking.",
+  "earlier": "remove: pan @oven ; actor passive || cut: part ; actor passive || return: remainder @oven ; actor passive",
+  "blind": "remove: pan @oven ; mod 🙌,👀 ; actor passive || cut: part ; actor passive || return: remainder @oven ; actor passive",
+  "blind_confidence": "low",
+  "blind_note": "conditional passive procedure; whether condition is a 👀 test and whether these count as instructed loops",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G094",
+  "domain": "cooking",
+  "sentence": "Scald an earthen or china teapot.",
+  "earlier": "scald: teapot",
+  "blind": "scald: teapot",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G095",
+  "domain": "cooking",
+  "sentence": "Line a brick mould with Vanilla Ice Cream, put in layer of lady fingers, and fill the centre with preserved strawberries or large fresh fruit cut in halves; cover with ice cream, pack in salt and ice, and let stand one hour.",
+  "earlier": "line: mould, cream || put: layer || fill: centre, strawberry, fruit || cover: cream || pack: @salt || stand: ; exit implied \"one hour\"",
+  "blind": "line: mould, cream || put: layer || fill: centre, strawberry, fruit || cover: cream || pack @salt @ice || stand ; exit implied \"one hour\"",
+  "blind_confidence": "medium",
+  "blind_note": "'layer of lady fingers' head lemma; pack-in as locative",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G096",
+  "domain": "cooking",
+  "sentence": "Put in a kettle, cover with boiling salted water, add two slices each of carrot and onion, and a stalk of celery.",
+  "earlier": "put: @kettle || cover: water || add: slice, stalk ; amt 2",
+  "blind": "put @kettle || cover: water || add: carrot, onion, celery ; amt 2 slice, 2 slice, 1 stalk",
+  "blind_confidence": "medium",
+  "blind_note": "head lemma slice/stalk vs ingredient; amt format",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G097",
+  "domain": "cooking",
+  "sentence": "Brush with milk edges of filled pieces.",
+  "earlier": "brush: edge, milk",
+  "blind": "brush: edge, milk",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G098",
+  "domain": "cooking",
+  "sentence": "Wet edge of crust and put around a rim, having rim come close to edge.",
+  "earlier": "wet: edge || put: @rim",
+  "blind": "wet: edge || put @rim",
+  "blind_confidence": "medium",
+  "blind_note": "'having rim come close to edge' not a loop",
+  "kind": "agree"
+ },
+ {
+  "id": "G099",
+  "domain": "cooking",
+  "sentence": "Add chocolate, and stir until chocolate is melted; then boil seven minutes longer.",
+  "earlier": "add: chocolate || stir: ; mod 🙌,👀 ; exit explicit \"until chocolate is melted\" || boil: ; exit implied \"seven minutes\"",
+  "blind": "add: chocolate || stir ; mod 🙌,👀 ; exit explicit \"until chocolate is melted\" || boil ; exit implied \"seven minutes longer\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G100",
+  "domain": "cooking",
+  "sentence": "Clean and parboil oysters; drain, and add to liquor body bones and tough claw meat from lobster, water, celery, and onion.",
+  "earlier": "clean: oyster || parboil: oyster || drain: || add: bone, meat, water, celery, onion @liquor",
+  "blind": "clean: oyster || parboil: oyster || drain || add: bone, meat, water, celery, onion @liquor",
+  "blind_confidence": "medium",
+  "blind_note": "object list head lemmas",
+  "kind": "agree"
+ },
+ {
+  "id": "G101",
+  "domain": "cooking",
+  "sentence": "Steaks should be cut at least an inch thick, and from that to two and one-half inches.",
+  "earlier": "cut: steak ; actor passive",
+  "blind": "cut: steak ; actor passive",
+  "blind_confidence": "low",
+  "blind_note": "could be descriptive advice (-) rather than procedural passive",
+  "kind": "agree"
+ },
+ {
+  "id": "G102",
+  "domain": "cooking",
+  "sentence": "Just before putting into pans, add soda dissolved in hot water.",
+  "earlier": "add: soda",
+  "blind": "add: soda",
+  "blind_confidence": "medium",
+  "blind_note": "'before putting into pans' not counted as separate loop",
+  "kind": "agree"
+ },
+ {
+  "id": "G103",
+  "domain": "cooking",
+  "sentence": "Remove from fondant, invert, and slip from fork to a board.",
+  "earlier": "remove: @fondant || invert: || slip: @board ; exit implied \"to a board\"",
+  "blind": "remove @fondant || invert || slip @fork @board ; exit implied \"to a board\"",
+  "blind_confidence": "medium",
+  "blind_note": "destination exit tier",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G104",
+  "domain": "cooking",
+  "sentence": "Spread circular pieces of toasted bread with sardines (from which bones have been removed) rubbed to a paste, with a small quantity of creamed butter and seasoned with Worcestershire Sauce and a few grains cayenne.",
+  "earlier": "spread: piece, sardine",
+  "blind": "spread: piece, sardine",
+  "blind_confidence": "medium",
+  "blind_note": "participial 'rubbed to a paste ... seasoned' treated as prep state",
+  "kind": "agree"
+ },
+ {
+  "id": "G105",
+  "domain": "cooking",
+  "sentence": "Mix lemon juice and rind with sugar and yolks of eggs slightly beaten; cook ten minutes in double boiler, stirring constantly; then add cocoanut.",
+  "earlier": "mix: juice, rind, sugar, yolk || cook: @boiler ; exit implied \"ten minutes\" || add: cocoanut",
+  "blind": "mix: juice, rind, sugar, yolk || cook @boiler ; exit implied \"ten minutes\" || add: cocoanut",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G106",
+  "domain": "cooking",
+  "sentence": "Cream the butter, add sugar gradually, and continue beating; then add yolks of eggs beaten until thick and lemon-colored, whites of eggs beaten until stiff and dry, flour, mace, and brandy.",
+  "earlier": "cream: butter || add: sugar || beat: || add: yolk, white, flour, mace, brandy",
+  "blind": "cream: butter || add: sugar || beat || add: yolk, white, flour, mace, brandy",
+  "blind_confidence": "medium",
+  "blind_note": "'continue beating' as a bare-verb loop",
+  "kind": "agree"
+ },
+ {
+  "id": "G107",
+  "domain": "cooking",
+  "sentence": "Drop small portions from tip of spoon on a buttered inverted dripping-pan two inches apart.",
+  "earlier": "drop: portion @pan",
+  "blind": "drop: portion @spoon @dripping-pan ; exit implied \"on a buttered inverted dripping-pan\"",
+  "blind_confidence": "medium",
+  "blind_note": "destination exit tier",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G108",
+  "domain": "cooking",
+  "sentence": "Sprinkle with salt and pepper; dip in flour, egg, and crumbs; fry slowly, until well browned, in salt pork fat or butter; then remove cutlets to stewpan and pour over one and one-half cups Brown Sauce.",
+  "earlier": "sprinkle: salt, pepper || dip: @flour || fry: ; mod 🙌,👀 ; exit explicit \"until well browned\" || remove: cutlet @stewpan || pour: sauce ; amt 1 1/2 cup",
+  "blind": "sprinkle: salt, pepper || dip @flour @egg @crumb || fry @fat @butter ; mod 🙌,👀 ; exit explicit \"until well browned\" || remove: cutlet @stewpan || pour: sauce ; amt 1 1/2 cup",
+  "blind_confidence": "medium",
+  "blind_note": "dip media as locatives vs objects; amt format",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G109",
+  "domain": "cooking",
+  "sentence": "Cut in strips five inches long and one-fourth inch wide.",
+  "earlier": "cut: @strip ; exit implied \"in strips\"",
+  "blind": "cut @strip",
+  "blind_confidence": "medium",
+  "blind_note": "'in strips' result form vs locative; no exit",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G110",
+  "domain": "cooking",
+  "sentence": "Cook onion and mushroom in butter five minutes, add flour, and pour on gradually oyster liquor and chicken stock.",
+  "earlier": "cook: onion, mushroom @butter ; exit implied \"five minutes\" || add: flour || pour: liquor, stock",
+  "blind": "cook: onion, mushroom, butter ; exit implied \"five minutes\" || add: flour || pour: liquor, stock",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G111",
+  "domain": "cooking",
+  "sentence": "Spread steak with butter, sprinkle with salt, pepper, and finely chopped parsley.",
+  "earlier": "spread: steak, butter || sprinkle: salt, pepper, parsley",
+  "blind": "spread: steak, butter || sprinkle: salt, pepper, parsley",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G112",
+  "domain": "cooking",
+  "sentence": "Clean mushroom stems, break in pieces, cover with water, and cook slowly until stock is reduced to one-third cup.",
+  "earlier": "clean: stem || break: @piece || cover: water || cook: ; exit explicit \"until stock is reduced to one-third cup\"",
+  "blind": "clean: stem || break @piece || cover: water || cook ; exit explicit \"until stock is reduced to one-third cup\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G113",
+  "domain": "cooking",
+  "sentence": "Make same as other jellies and cover bottom of shallow pan with one-half the mixture.",
+  "earlier": "make: || cover: bottom, mixture ; amt 1/2",
+  "blind": "make || cover: bottom, mixture ; amt 1/2",
+  "blind_confidence": "medium",
+  "blind_note": "'make same as other jellies' kept as bare loop",
+  "kind": "agree"
+ },
+ {
+  "id": "G114",
+  "domain": "cooking",
+  "sentence": "Season with salt and pepper.",
+  "earlier": "season: salt, pepper",
+  "blind": "season: salt, pepper",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G115",
+  "domain": "cooking",
+  "sentence": "Follow recipe for Fried Eggplant I.",
+  "earlier": "follow: recipe",
+  "blind": "follow: recipe",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G116",
+  "domain": "cooking",
+  "sentence": "Cover the centre of a platter with finely chopped and seasoned cooked spinach.",
+  "earlier": "cover: centre, spinach",
+  "blind": "cover: centre, spinach",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G117",
+  "domain": "cooking",
+  "sentence": "Reduce stock to three-fourths cup, cool, and remove fat.",
+  "earlier": "reduce: stock ; exit implied \"to three-fourths cup\" || cool: || remove: fat",
+  "blind": "reduce: stock ; exit implied \"to three-fourths cup\" || cool || remove: fat",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G118",
+  "domain": "cooking",
+  "sentence": "Place a zephyrette over each and press together.",
+  "earlier": "place: zephyrette || press:",
+  "blind": "place: zephyrette || press",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G119",
+  "domain": "cooking",
+  "sentence": "Cook meal in boiling water twenty minutes; add milk, dry ingredients mixed and sifted, yolks of eggs well beaten, butter, and whites of eggs beaten stiff.",
+  "earlier": "cook: meal @water ; exit implied \"twenty minutes\" || add: milk, ingredient, yolk, butter, white",
+  "blind": "cook: meal @water ; exit implied \"twenty minutes\" || add: milk, ingredient, yolk, butter, white",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G120",
+  "domain": "cooking",
+  "sentence": "Season with Tabasco Sauce or few grains paprika.",
+  "earlier": "season: sauce, paprika ; amt few",
+  "blind": "season: sauce, paprika",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G121",
+  "domain": "cooking",
+  "sentence": "Remove crackers, turn chowder into a tureen, and put crackers on top.",
+  "earlier": "remove: cracker || turn: chowder @tureen ; exit implied \"into a tureen\" || put: cracker @top",
+  "blind": "remove: cracker || turn: chowder @tureen ; exit implied \"into a tureen\" || put: cracker @top",
+  "blind_confidence": "medium",
+  "blind_note": "destination exit tier",
+  "kind": "agree"
+ },
+ {
+  "id": "G122",
+  "domain": "cooking",
+  "sentence": "Fry in deep fat, and drain on brown paper.",
+  "earlier": "fry: @fat || drain: @paper",
+  "blind": "fry @fat || drain @paper",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G123",
+  "domain": "cooking",
+  "sentence": "Add an equal quantity of small boiled onions, and twice the quantity of raw oysters which have been previously cleaned.",
+  "earlier": "add: onion, oyster",
+  "blind": "add: onion, oyster",
+  "blind_confidence": "medium",
+  "blind_note": "relative quantities ('equal quantity', 'twice') not encoded as amt",
+  "kind": "agree"
+ },
+ {
+  "id": "G124",
+  "domain": "cooking",
+  "sentence": "Roast, with Champagne Sauce, 237.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G125",
+  "domain": "cooking",
+  "sentence": "Add yolk of egg, seasonings, corn-starch, and cream beaten until stiff.",
+  "earlier": "add: yolk, seasoning, corn-starch, cream",
+  "blind": "add: yolk, seasoning, corn-starch, cream",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G126",
+  "domain": "cooking",
+  "sentence": "Cook milk and bread crumbs ten minutes, add salmon chopped and rubbed through a sieve; then add cream, egg slightly beaten, melted butter, salt, and pepper.",
+  "earlier": "cook: milk, crumb ; exit implied \"ten minutes\" || add: salmon || add: cream, egg, butter, salt, pepper",
+  "blind": "cook: milk, crumb ; exit implied \"ten minutes\" || add: salmon || add: cream, egg, butter, salt, pepper",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G127",
+  "domain": "cooking",
+  "sentence": "Season with salt and pepper, put into a hot buttered frying-pan, moisten with milk or cream, stir until well mixed, spread evenly, then place on a part of the range where it may slowly brown underneath.",
+  "earlier": "season: salt, pepper || put: @pan || moisten: milk, cream || stir: ; exit explicit \"until well mixed\" || spread: || place: @part",
+  "blind": "season: salt, pepper || put @frying-pan || moisten: milk, cream || stir ; exit explicit \"until well mixed\" || spread || place @part",
+  "blind_confidence": "medium",
+  "blind_note": "final 'where it may slowly brown' not encoded as exit",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G128",
+  "domain": "cooking",
+  "sentence": "Turn on platter, and pour around Thin White Sauce.",
+  "earlier": "turn: @platter || pour: sauce",
+  "blind": "turn @platter || pour: sauce",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G129",
+  "domain": "cooking",
+  "sentence": "Marinate with French Dressing.",
+  "earlier": "marinate: dressing",
+  "blind": "marinate: dressing",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G130",
+  "domain": "cooking",
+  "sentence": "Cool, and cut meat from cheek in small cubes.",
+  "earlier": "cool: || cut: meat @cheek @cube ; exit implied \"in small cubes\"",
+  "blind": "cool || cut: meat @cheek",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G131",
+  "domain": "cooking",
+  "sentence": "Pare four Bartlett pears, cut in fourths lengthwise, and sauté in butter until browned.",
+  "earlier": "pare: pear ; amt 4 || cut: @fourth || sauté: @butter ; mod 🙌,👀 ; exit explicit \"until browned\"",
+  "blind": "pare: pear ; amt 4 || cut @fourth || saute @butter ; mod 🙌,👀 ; exit explicit \"until browned\"",
+  "blind_confidence": "medium",
+  "blind_note": "'in fourths' as @ vs result",
+  "kind": "different actions"
+ },
+ {
+  "id": "G132",
+  "domain": "cooking",
+  "sentence": "Wipe chops, sprinkle with salt and pepper, place in a hot frying-pan, and cook slowly until tender, and well browned on each side.",
+  "earlier": "wipe: chop || sprinkle: salt, pepper || place: @pan || cook: ; mod 🙌,🫶🧠🗯 ; exit explicit \"until tender\"",
+  "blind": "wipe: chop || sprinkle: salt, pepper || place @frying-pan || cook ; mod 🙌,👀 ; exit explicit \"until tender, and well browned on each side\"",
+  "blind_confidence": "medium",
+  "blind_note": "'tender' may imply a touch/fork test glyph beyond 👀",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G133",
+  "domain": "cooking",
+  "sentence": "Mix cream, bread crumbs, and salt.",
+  "earlier": "mix: cream, crumb, salt",
+  "blind": "mix: cream, crumb, salt",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G134",
+  "domain": "cooking",
+  "sentence": "Chiccory or endive may be obtained throughout the year, but during January, February, March, and April supply is imported.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G135",
+  "domain": "cooking",
+  "sentence": "⅓ cup boiling water",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G136",
+  "domain": "cooking",
+  "sentence": "¼ teaspoon salt",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G137",
+  "domain": "cooking",
+  "sentence": "BOSTON Tremont and Beacon Sts., and Copley Square",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G138",
+  "domain": "cooking",
+  "sentence": "¼ teaspoon salt",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G139",
+  "domain": "cooking",
+  "sentence": "¼ teaspoon salt",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G140",
+  "domain": "cooking",
+  "sentence": "Various Italian pastes are made from the same mixture.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G141",
+  "domain": "cooking",
+  "sentence": "3 squares Baker’s chocolate",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G142",
+  "domain": "cooking",
+  "sentence": "Apple Fritters I, 349.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G143",
+  "domain": "cooking",
+  "sentence": "1 tablespoon lean raw ham, finely chopped",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G144",
+  "domain": "cooking",
+  "sentence": "1 cup White Stock III",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G145",
+  "domain": "cooking",
+  "sentence": "Few grains cayenne",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G146",
+  "domain": "cooking",
+  "sentence": "Bordelaise Sauce, 196.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G147",
+  "domain": "cooking",
+  "sentence": "Punch II, 43.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G148",
+  "domain": "cooking",
+  "sentence": "Leaf lard is the best, and is tried out from the leaf shaped pieces of solid fat which lie inside the flank.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G149",
+  "domain": "cooking",
+  "sentence": "Small crack, 290°",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G150",
+  "domain": "cooking",
+  "sentence": "Use one-half recipe for Milk and Water Bread made with entire wheat flour (see p. 54), and add two tablespoons molasses and one cup English walnut meats or pecan nut broken in small pieces.",
+  "earlier": "-",
+  "blind": "use: recipe ; amt 1/2 || add: molasses, meat ; amt 2 tablespoon, 1 cup",
+  "blind_confidence": "medium",
+  "blind_note": "has '(see p. 54)' cross-ref but also concrete steps; kept",
+  "kind": "loop vs no loop"
+ },
+ {
+  "id": "G151",
+  "domain": "craft.knitting",
+  "sentence": "Slip 1, knit 1, * purl 2, knit 2, repeat to end, knitting last stitch.",
+  "earlier": "slip: stitch ; amt 1 || knit: stitch ; amt 1 || purl: stitch ; amt 2 || knit: stitch ; amt 2 || repeat: @end",
+  "blind": "slip: stitch ; amt 1 || knit: stitch ; amt 1 || purl: stitch ; amt 2 || knit: stitch ; amt 2 || repeat ; exit implied \"to end\"",
+  "blind_confidence": "medium",
+  "blind_note": "'knitting last stitch' treated as participle, not a loop",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G152",
+  "domain": "craft.knitting",
+  "sentence": "For the loop, make a chain of 30 stitches, turn and make a double in each stitch; fasten securely beneath the button.",
+  "earlier": "make: chain || turn: || make: double @stitch || fasten: @button",
+  "blind": "make: chain ; amt 30 || turn || make: double @stitch || fasten @button",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G153",
+  "domain": "craft.knitting",
+  "sentence": "Make a tassel of the colored (blue) yarn, and attach to top of cap by a crocheted cord.",
+  "earlier": "make: tassel || attach: @top ; exit implied \"to top of cap\"",
+  "blind": "make: tassel, yarn || attach: cord @top",
+  "blind_confidence": "medium",
+  "blind_note": "'by a crocheted cord' taken as tool object; colored yarn as material",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G154",
+  "domain": "craft.knitting",
+  "sentence": "Knit 2, narrow; continue in pattern.",
+  "earlier": "knit: stitch ; amt 2 || narrow: || continue: @pattern",
+  "blind": "knit: stitch ; amt 2 || narrow || continue",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G155",
+  "domain": "craft.knitting",
+  "sentence": "Then proceed to make the crossed loop and knit it off in the same way for the next and following stitches.",
+  "earlier": "make: loop",
+  "blind": "make: loop || knit: loop",
+  "blind_confidence": "medium",
+  "blind_note": "pronoun 'it' resolved to loop; 'proceed to' treated as auxiliary",
+  "kind": "different actions"
+ },
+ {
+  "id": "G156",
+  "domain": "craft.knitting",
+  "sentence": "Take 26 stitches on one needle, leaving all other stitches idle; take a stitch from each side every time across until but 42 stitches are left on both idle needles.",
+  "earlier": "take: stitch @needle ; amt 26 || take: stitch ; exit explicit \"until but 42 stitches are left on both idle needles\"",
+  "blind": "take: stitch @needle ; amt 26 || take: stitch @side ; exit explicit \"until but 42 stitches are left on both idle needles\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G157",
+  "domain": "craft.knitting",
+  "sentence": "Make five buttonholes at equal distances apart, and begin the narrowing for collar in the 11th row, continuing like left front.",
+  "earlier": "make: buttonhole ; amt 5 || begin: narrowing @row",
+  "blind": "make: buttonhole ; amt 5 || begin: narrowing @row",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G158",
+  "domain": "craft.knitting",
+  "sentence": "Use No. 16 steel needles, with Spanish knitting-yarn or worsted.",
+  "earlier": "use: needle, yarn",
+  "blind": "use: needle, yarn, worsted",
+  "blind_confidence": "medium",
+  "blind_note": "'No. 16' is a size, not an amount",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G159",
+  "domain": "craft.knitting",
+  "sentence": "Repeat this row seven times, when you will have taken 8 stitches from each side.",
+  "earlier": "repeat: row",
+  "blind": "repeat: row ; exit explicit \"seven times\"",
+  "blind_confidence": "medium",
+  "blind_note": "repeat count treated as explicit exit; 'when you will have...' is a consequence, not a separate step",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G160",
+  "domain": "craft.knitting",
+  "sentence": "Sew up the sleeves, and place the sleeve-seam an inch to the front of the side-seam, easing in any fulness there is around the top.",
+  "earlier": "sew: sleeve || place: seam @front",
+  "blind": "sew: sleeve || place: sleeve-seam @front",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G161",
+  "domain": "craft.knitting",
+  "sentence": "Miss 1st stitch, a double in each remaining stitch, turn.",
+  "earlier": "miss: stitch || turn:",
+  "blind": "miss: stitch || make: double @stitch || turn",
+  "blind_confidence": "medium",
+  "blind_note": "verbless 'a double in each...' given implied action make",
+  "kind": "different actions"
+ },
+ {
+  "id": "G162",
+  "domain": "craft.knitting",
+  "sentence": "Fasten wool where you started the underarm chain, make the required number of stars (not widening) across shoulder, and 9 stars on the chain under the arm.",
+  "earlier": "fasten: wool || make: star",
+  "blind": "fasten: wool || make: star, star @shoulder @chain ; amt 9",
+  "blind_confidence": "medium",
+  "blind_note": "elided second 'make' merged into one loop; 'where you started' clause has no PP head",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G163",
+  "domain": "craft.knitting",
+  "sentence": "For the instep: Slip 1st 18 stitches on to the needle, join in the color, knit 21 stitches, turn and knit back.",
+  "earlier": "slip: stitch @needle ; amt 18 || join: color || knit: stitch ; amt 21 || turn: || knit:",
+  "blind": "slip: stitch @needle ; amt 18 || join: color || knit: stitch ; amt 21 || turn || knit",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G164",
+  "domain": "craft.knitting",
+  "sentence": "Divide the width into three parts, 4 blocks for back of neck and 4 for each front.",
+  "earlier": "divide: width @part ; exit implied \"into three parts\"",
+  "blind": "divide: width ; exit implied \"into three parts\"",
+  "blind_confidence": "medium",
+  "blind_note": "'into three parts' read as a result state, not a locative",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G165",
+  "domain": "craft.knitting",
+  "sentence": "Fasten blue yarn at right front and work a row of loops as described, fastening the chains between groups of 3 trebles.",
+  "earlier": "fasten: yarn @front || work: loop",
+  "blind": "fasten: yarn @front || work: row",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G166",
+  "domain": "craft.knitting",
+  "sentence": "Sew up the side and shoulder-seams, taking a stitch from each edge and keeping the edges perfectly even, being careful not to draw the sewing-yarn so tightly as to pucker the seam in the least.",
+  "earlier": "sew: side, seam",
+  "blind": "sew: seam",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G167",
+  "domain": "craft.knitting",
+  "sentence": "Surely it seems a very sensible way: Take a length of yarn six times as long as the cord is wanted; make a slip or half knot at one end and pass the other end down through it to form a loop, then tie the ends of yarn together.",
+  "earlier": "take: length || make: knot @end || pass: end || tie: end",
+  "blind": "take: length || make: knot @end || pass: end @knot ; exit implied \"to form a loop\" || tie: end",
+  "blind_confidence": "medium",
+  "blind_note": "'through it' resolved to knot; purpose clause read as result exit; lead-in clause not a loop",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G168",
+  "domain": "craft.knitting",
+  "sentence": "Fourth Finger: Knit 5 stitches from back of hand on 1 needle, 6 stitches from palm on another, pick up 3 stitches at base of 3d finger on 3d needle, knit 26 rounds on the 14 stitches, then narrow off as the thumb.",
+  "earlier": "knit: stitch @needle ; amt 5 || pick: stitch ; amt 3 || knit: round ; amt 26 || narrow:",
+  "blind": "knit: stitch, stitch @back @needle @palm @another ; amt 5, 6 || pick up: stitch @base @needle ; amt 3 || knit: round @stitch ; amt 26 || narrow",
+  "blind_confidence": "medium",
+  "blind_note": "elided second 'knit' (6 from palm) merged into the first loop",
+  "kind": "different actions"
+ },
+ {
+  "id": "G169",
+  "domain": "craft.knitting",
+  "sentence": "Slip 1, knit 1, * purl 2, knit 2, repeat from * 5 times, purl 2, knit 1, turn.",
+  "earlier": "slip: stitch ; amt 1 || knit: stitch ; amt 1 || purl: stitch ; amt 2 || knit: stitch ; amt 2 || repeat: || purl: stitch ; amt 2 || knit: stitch ; amt 1 || turn:",
+  "blind": "slip: stitch ; amt 1 || knit: stitch ; amt 1 || purl: stitch ; amt 2 || knit: stitch ; amt 2 || repeat ; exit explicit \"5 times\" || purl: stitch ; amt 2 || knit: stitch ; amt 1 || turn",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G170",
+  "domain": "craft.knitting",
+  "sentence": "Plain to within 7 stitches of the end; break wool and fasten in at other end again.",
+  "earlier": "break: wool || fasten: @end",
+  "blind": "knit ; exit implied \"to within 7 stitches of the end\" || break: wool || fasten @end",
+  "blind_confidence": "low",
+  "blind_note": "verbless 'Plain to within...' given implied action knit",
+  "kind": "different actions"
+ },
+ {
+  "id": "G171",
+  "domain": "craft.knitting",
+  "sentence": "Gather up the ends of the scarf and finish with cord and tassel, or a bow of ribbon, as preferred.",
+  "earlier": "gather: end || finish: cord, tassel",
+  "blind": "gather: end || finish: cord, tassel, bow",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G172",
+  "domain": "craft.knitting",
+  "sentence": "Make another row in the same way, then work in seed-stitch as you did the body of the jacket (a double under 1 chain, chain 1) for 8 rows, widening the same stitches at corners each time.",
+  "earlier": "make: row || work: ; exit explicit \"for 8 rows\"",
+  "blind": "make: row || work ; exit explicit \"for 8 rows\"",
+  "blind_confidence": "medium",
+  "blind_note": "parenthetical stitch gloss not counted as loops; 'in seed-stitch' treated as manner",
+  "kind": "agree"
+ },
+ {
+  "id": "G173",
+  "domain": "craft.knitting",
+  "sentence": "Cast on 70 stitches, knit back and forth plain until cloth is about 10 inches square, and bind off.",
+  "earlier": "cast: stitch ; amt 70 || knit: ; mod 🙌,👀 ; exit explicit \"until cloth is about 10 inches square\" || bind:",
+  "blind": "cast on: stitch ; amt 70 || knit ; exit explicit \"until cloth is about 10 inches square\" || bind off",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "different actions"
+ },
+ {
+  "id": "G174",
+  "domain": "craft.knitting",
+  "sentence": "Make 12 stars in the row, taking the 4th loop of each star in same stitch with last stitch of preceding star, and 5th in stitch ahead, so that you get 2 stars over each star of preceding row.",
+  "earlier": "make: star ; amt 12",
+  "blind": "make: star @row ; amt 12",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G175",
+  "domain": "craft.knitting",
+  "sentence": "Make a shorter chain for each cuff, lace together and tie in a little bow to the sleeve.",
+  "earlier": "make: chain || lace: || tie: @sleeve",
+  "blind": "make: chain || lace || tie @sleeve ; exit implied \"in a little bow\"",
+  "blind_confidence": "medium",
+  "blind_note": "'in a little bow' read as result state",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G176",
+  "domain": "craft.knitting",
+  "sentence": "Knit 22 rounds plain. * Narrow, knit 1; repeat around; knit 1 round plain; repeat from *.",
+  "earlier": "knit: round ; amt 22 || narrow: || knit: stitch ; amt 1 || repeat: || knit: round ; amt 1 || repeat:",
+  "blind": "knit: round ; amt 22 || narrow || knit: stitch ; amt 1 || repeat ; exit implied \"around\" || knit: round ; amt 1 || repeat",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G177",
+  "domain": "craft.knitting",
+  "sentence": "Widen in every 6th stitch.",
+  "earlier": "widen: @stitch",
+  "blind": "widen @stitch",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G178",
+  "domain": "craft.knitting",
+  "sentence": "Knit 34 rows, then knit 43 stitches, bind off 18 stitches for the neck, knit remaining 43 stitches, and on these continue with the front.",
+  "earlier": "knit: row ; amt 34 || knit: stitch ; amt 43 || bind: stitch @neck ; amt 18 || knit: stitch ; amt 43 || continue: @front",
+  "blind": "knit: row ; amt 34 || knit: stitch ; amt 43 || bind off: stitch ; amt 18 || knit: stitch ; amt 43 || continue: front",
+  "blind_confidence": "medium",
+  "blind_note": "'continue with the front' — front as with-object",
+  "kind": "different actions"
+ },
+ {
+  "id": "G179",
+  "domain": "craft.knitting",
+  "sentence": "Also with white, make 2 trebles in every space.",
+  "earlier": "make: treble @space ; amt 2",
+  "blind": "make: treble, white @space ; amt 2",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G180",
+  "domain": "craft.knitting",
+  "sentence": "Continue working in this way, knitting 6 more stitches forward each row and knitting back on the same, until you have 36 stitches on the needle.",
+  "earlier": "work: ; exit explicit \"until you have 36 stitches on the needle\"",
+  "blind": "continue ; exit explicit \"until you have 36 stitches on the needle\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "different actions"
+ },
+ {
+  "id": "G181",
+  "domain": "craft.knitting",
+  "sentence": "Cast 18 stitches on each of three needles.",
+  "earlier": "cast: stitch @needle ; amt 18",
+  "blind": "cast on: stitch @needle ; amt 18",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "different actions"
+ },
+ {
+  "id": "G182",
+  "domain": "craft.knitting",
+  "sentence": "Cast on 85 stitches; knit in basket-stitch, as follows:",
+  "earlier": "cast: stitch ; amt 85 || knit: @stitch",
+  "blind": "cast on: stitch ; amt 85 || knit",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "different actions"
+ },
+ {
+  "id": "G183",
+  "domain": "craft.knitting",
+  "sentence": "Change to steel needles and knit 12 ribs for the wrist; change to the larger (No. 5) needles, * knit 4, narrow; repeat across, then knit 12 ribs, join the Angora, knit 7 ribs, and bind off.",
+  "earlier": "change: @needle || knit: rib ; amt 12 || change: @needle || knit: stitch ; amt 4 || narrow: || repeat: || knit: rib ; amt 12 || join: angora || knit: rib ; amt 7 || bind:",
+  "blind": "change @needle || knit: rib ; amt 12 || change @needle || knit: stitch ; amt 4 || narrow || repeat ; exit implied \"across\" || knit: rib ; amt 12 || join: angora || knit: rib ; amt 7 || bind off",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "different actions"
+ },
+ {
+  "id": "G184",
+  "domain": "craft.knitting",
+  "sentence": "Knit the crown on the 16 middle stitches, in the triple ribs described.",
+  "earlier": "knit: crown @stitch",
+  "blind": "knit: crown @stitch",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G185",
+  "domain": "craft.knitting",
+  "sentence": "Continue until the border is five checks deep, or 30 rows.",
+  "earlier": "continue: ; exit explicit \"until the border is five checks deep\"",
+  "blind": "continue ; exit explicit \"until the border is five checks deep, or 30 rows\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G186",
+  "domain": "craft.knitting",
+  "sentence": "Knit another piece to correspond for back.",
+  "earlier": "knit: piece",
+  "blind": "knit: piece",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G187",
+  "domain": "craft.knitting",
+  "sentence": "Run the stitches before the opening on a spare needle and on the stitches at the other side of opening knit 2, purl 2 for 12 rows.",
+  "earlier": "run: stitch @needle || knit: stitch ; amt 2 || purl: stitch ; amt 2 ; exit explicit \"for 12 rows\"",
+  "blind": "run: stitch @needle || knit: stitch @stitch ; amt 2 || purl: stitch ; exit explicit \"for 12 rows\" ; amt 2",
+  "blind_confidence": "medium",
+  "blind_note": "'for 12 rows' scopes the rib pair; attached to the last loop",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G188",
+  "domain": "craft.knitting",
+  "sentence": "Continue knitting back and forth for 2 inches.",
+  "earlier": "knit: ; exit explicit \"for 2 inches\"",
+  "blind": "continue ; exit explicit \"for 2 inches\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "different actions"
+ },
+ {
+  "id": "G189",
+  "domain": "craft.knitting",
+  "sentence": "Run an elastic band or tape in the beading, between the 2 triple trebles, and make a bow of ribbon for instep of the same shade as the yarn.",
+  "earlier": "run: band, tape @beading || make: bow",
+  "blind": "run: band, tape @beading || make: bow",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G190",
+  "domain": "craft.knitting",
+  "sentence": "Pick up the 4 stitches cast on at base of thumb, making 48 stitches on the hand.",
+  "earlier": "pick: stitch ; amt 4",
+  "blind": "pick up: stitch @base ; amt 4",
+  "blind_confidence": "medium",
+  "blind_note": "'making 48 stitches' treated as participle, not exit",
+  "kind": "different actions"
+ },
+ {
+  "id": "G191",
+  "domain": "craft.knitting",
+  "sentence": "Use two threads of the floss at once.",
+  "earlier": "use: thread ; amt 2",
+  "blind": "use: thread ; amt 2",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G192",
+  "domain": "craft.knitting",
+  "sentence": "Draw out the loop, insert hook in ring, draw up a loop, wool over, insert hook in ring, draw up another loop, wool over, draw through all the loops on needle, chain 1, and repeat until you have 11 wedge-stitches in the ring; join.",
+  "earlier": "draw: loop || insert: hook @ring || draw: loop || insert: hook @ring || draw: loop || draw: @loop || chain: ; amt 1 || repeat: ; exit explicit \"until you have 11 wedge-stitches in the ring\" || join:",
+  "blind": "draw: loop || insert: hook @ring || draw: loop || wool over || insert: hook @ring || draw: loop || wool over || draw @loop || chain ; amt 1 || repeat ; exit explicit \"until you have 11 wedge-stitches in the ring\" || join",
+  "blind_confidence": "medium",
+  "blind_note": "'wool over' as a bare-verb loop; 'draw through all the loops' locative",
+  "kind": "different actions"
+ },
+ {
+  "id": "G193",
+  "domain": "craft.knitting",
+  "sentence": "Cast on 15 stitches with white yarn, using medium-size steel needles.",
+  "earlier": "cast: stitch, yarn, needle ; amt 15",
+  "blind": "cast on: stitch, yarn, needle ; amt 15",
+  "blind_confidence": "medium",
+  "blind_note": "'using ... needles' taken as tool object",
+  "kind": "different actions"
+ },
+ {
+  "id": "G194",
+  "domain": "craft.knitting",
+  "sentence": "Knit 6 plain, turn; knit back on these 6 stitches, turn.",
+  "earlier": "knit: stitch ; amt 6 || turn: || knit: @stitch || turn:",
+  "blind": "knit: stitch ; amt 6 || turn || knit @stitch || turn",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G195",
+  "domain": "craft.knitting",
+  "sentence": "Decrease every other stitch by knitting two stitches together until you have 12 stitches on each of two needles opposite each other.",
+  "earlier": "decrease: ; exit explicit \"until you have 12 stitches on each of two needles\"",
+  "blind": "decrease: stitch ; exit explicit \"until you have 12 stitches on each of two needles opposite each other\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G196",
+  "domain": "craft.knitting",
+  "sentence": "Cast on 52 stitches on 3 needles; 16-16-20.",
+  "earlier": "cast: stitch @needle ; amt 52",
+  "blind": "cast on: stitch @needle ; amt 52",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "different actions"
+ },
+ {
+  "id": "G197",
+  "domain": "craft.knitting",
+  "sentence": "Knit 2, purl 1.",
+  "earlier": "knit: stitch ; amt 2 || purl: stitch ; amt 1",
+  "blind": "knit: stitch ; amt 2 || purl: stitch ; amt 1",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G198",
+  "domain": "craft.knitting",
+  "sentence": "On the chain make 8 stars, widen, (1 star, widen, 9 stars, widen) twice, 1 star, widen, 8 stars.",
+  "earlier": "make: star @chain ; amt 8 || widen:",
+  "blind": "make: star @chain ; amt 8 || widen || make: star ; amt 1 || widen || make: star ; amt 9 || widen ; exit explicit \"twice\" || make: star ; amt 1 || widen || make: star ; amt 8",
+  "blind_confidence": "low",
+  "blind_note": "parenthesised group 'twice' not expandable in notation; verbless star counts given action make",
+  "kind": "different actions"
+ },
+ {
+  "id": "G199",
+  "domain": "craft.knitting",
+  "sentence": "Chain 3, with white, miss 1st stitch of last row, make a treble in next, then a treble back in 1st stitch, forming a crossed treble; repeat around, join.",
+  "earlier": "chain: ; amt 3 || miss: stitch || make: treble || repeat: || join:",
+  "blind": "chain ; amt 3 || miss: stitch || make: treble, white @next || make: treble @stitch || repeat ; exit implied \"around\" || join",
+  "blind_confidence": "medium",
+  "blind_note": "'with white' attachment ambiguous; elided second treble kept as own loop (introduced by 'then')",
+  "kind": "different actions"
+ },
+ {
+  "id": "G200",
+  "domain": "craft.knitting",
+  "sentence": "Slip 1, purl 1, * knit 2, purl 2, repeat to end, knitting last stitch.",
+  "earlier": "slip: stitch ; amt 1 || purl: stitch ; amt 1 || knit: stitch ; amt 2 || purl: stitch ; amt 2 || repeat: @end",
+  "blind": "slip: stitch ; amt 1 || purl: stitch ; amt 1 || knit: stitch ; amt 2 || purl: stitch ; amt 2 || repeat ; exit implied \"to end\"",
+  "blind_confidence": "medium",
+  "blind_note": "'knitting last stitch' treated as participle, not a loop",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G201",
+  "domain": "craft.knitting",
+  "sentence": "Leave 8 doubles for back of neck and on the remaining 9 doubles work the other front to correspond.",
+  "earlier": "leave: double ; amt 8 || work: front",
+  "blind": "leave: double ; amt 8 || work: front @double",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G202",
+  "domain": "craft.knitting",
+  "sentence": "Cast on 97 stitches.",
+  "earlier": "cast: stitch ; amt 97",
+  "blind": "cast on: stitch ; amt 97",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "different actions"
+ },
+ {
+  "id": "G203",
+  "domain": "craft.knitting",
+  "sentence": "Join under arms, also, leaving the opening for armholes.",
+  "earlier": "join: @arm || leave: opening",
+  "blind": "join @arm",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "different actions"
+ },
+ {
+  "id": "G204",
+  "domain": "craft.knitting",
+  "sentence": "Repeat to end of round.",
+  "earlier": "repeat: @end ; exit implied \"to end of round\"",
+  "blind": "repeat ; exit implied \"to end of round\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G205",
+  "domain": "craft.knitting",
+  "sentence": "Work a row of doubles, break and fasten the wool securely.",
+  "earlier": "work: double || break: || fasten: wool",
+  "blind": "work: row || break: wool || fasten: wool",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G206",
+  "domain": "craft.knitting",
+  "sentence": "Still another pretty stitch, easily adjusted to any garment, is as follows: Chain a number of stitches divisible by 3, turn.",
+  "earlier": "chain: stitch || turn:",
+  "blind": "chain: stitch || turn",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G207",
+  "domain": "craft.knitting",
+  "sentence": "Knit in single rib (knit 1, purl 1) for 44 rounds, or until the wrist is as long as desired, then knit 16 rounds plain.",
+  "earlier": "knit: @rib ; exit explicit \"for 44 rounds\" || knit: round ; amt 16",
+  "blind": "knit ; exit explicit \"for 44 rounds, or until the wrist is as long as desired\" || knit: round ; amt 16",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G208",
+  "domain": "craft.knitting",
+  "sentence": "Widen in every 5th stitch.",
+  "earlier": "widen: @stitch",
+  "blind": "widen @stitch",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G209",
+  "domain": "craft.knitting",
+  "sentence": "The narrowing of a child's mitten may begin with every 4th stitch.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "medium",
+  "blind_note": "descriptive modal 'may begin'",
+  "kind": "agree"
+ },
+ {
+  "id": "G210",
+  "domain": "craft.knitting",
+  "sentence": "Like 114th, knitting last 6.",
+  "earlier": "-",
+  "blind": "follow: row",
+  "blind_confidence": "low",
+  "blind_note": "'Like 114th' treated as follow-row reference rather than skipped cross-ref",
+  "kind": "loop vs no loop"
+ },
+ {
+  "id": "G211",
+  "domain": "craft.knitting",
+  "sentence": "While intended for a small child, this hood may be very easily enlarged to fit any head.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G212",
+  "domain": "craft.knitting",
+  "sentence": "Cap: Chain 5, join to form a ring.",
+  "earlier": "chain: stitch ; amt 5 || join:",
+  "blind": "chain ; amt 5 || join ; exit implied \"to form a ring\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G213",
+  "domain": "craft.knitting",
+  "sentence": "Like 3d row, with white.",
+  "earlier": "-",
+  "blind": "follow: row, white",
+  "blind_confidence": "low",
+  "blind_note": "'Like 3d row' treated as follow-row reference rather than skipped cross-ref",
+  "kind": "loop vs no loop"
+ },
+ {
+  "id": "G214",
+  "domain": "craft.knitting",
+  "sentence": "By Emma Chalmers Monroe",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G215",
+  "domain": "craft.knitting",
+  "sentence": "As the sizes or numbers of needles vary, and also do methods of knitting, it is a good plan to work a little block before beginning the pattern.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G216",
+  "domain": "craft.knitting",
+  "sentence": "125, 127, 129.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G217",
+  "domain": "craft.knitting",
+  "sentence": "3, 4, 5.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G218",
+  "domain": "craft.knitting",
+  "sentence": "Knit 29 ribs plain, or without decreasing.",
+  "earlier": "knit: rib ; amt 29",
+  "blind": "knit: rib ; amt 29",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G219",
+  "domain": "craft.knitting",
+  "sentence": "But now you can have all the yarn that you will use without spending any money.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G220",
+  "domain": "craft.knitting",
+  "sentence": "Fifteen crosses.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "low",
+  "blind_note": "verbless row line; could be an elided 'make 15 crosses'",
+  "kind": "agree"
+ },
+ {
+  "id": "G221",
+  "domain": "craft.knitting",
+  "sentence": "Chain 4, 3 trebles in 1st loop, * chain 1, 3 trebles in next loop; repeat from * across the row, ending with 4 trebles, turn.",
+  "earlier": "chain: stitch ; amt 4 || chain: stitch ; amt 1 || repeat:",
+  "blind": "chain ; amt 4 || make: treble @loop ; amt 3 || chain ; amt 1 || make: treble @loop ; amt 3 || repeat ; exit implied \"across the row\" || turn",
+  "blind_confidence": "medium",
+  "blind_note": "verbless treble groups given action make; 'ending with 4 trebles' not a loop",
+  "kind": "different actions"
+ },
+ {
+  "id": "G222",
+  "domain": "craft.knitting",
+  "sentence": "Ladies' Sleeveless Jacket or Hug-Me-Tight",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G223",
+  "domain": "craft.knitting",
+  "sentence": "Entirely around the sweater make 4 rows of double crochet with blue yarn, working in both veins of stitch to avoid a rib, and putting 3 stitches in 1 at corners to turn smoothly.",
+  "earlier": "make: row ; amt 4",
+  "blind": "make: row, yarn @sweater ; amt 4",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G224",
+  "domain": "craft.knitting",
+  "sentence": "Darn with the black yarn, making three rows, over one rib and under three, alternating the stitches.",
+  "earlier": "darn: yarn",
+  "blind": "darn: yarn",
+  "blind_confidence": "medium",
+  "blind_note": "'making three rows' treated as participle, not exit",
+  "kind": "agree"
+ },
+ {
+  "id": "G225",
+  "domain": "craft.knitting",
+  "sentence": "The shoe may be made higher, if desired, and more buttonholes added.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G226",
+  "domain": "craft.ropework",
+  "sentence": "To make this, pass the end of rope around the spar or timber, then over itself; over and around the spar, and pass the end under itself and between rope and spar, as shown in the illustration.",
+  "earlier": "pass: end @spar || pass: end",
+  "blind": "pass: end @spar @timber || pass: end @itself || pass: end @spar || pass: end @itself @rope @spar",
+  "blind_confidence": "medium",
+  "blind_note": "elliptical 'over and around the spar' treated as its own pass loop",
+  "kind": "different actions"
+ },
+ {
+  "id": "G227",
+  "domain": "craft.ropework",
+  "sentence": "Take a spar or piece of wood the size of the intended eye A.",
+  "earlier": "take: spar, piece",
+  "blind": "take: spar, piece",
+  "blind_confidence": "medium",
+  "blind_note": "'piece of wood' head taken as piece, not wood",
+  "kind": "agree"
+ },
+ {
+  "id": "G228",
+  "domain": "craft.ropework",
+  "sentence": "To make this knot, form a bight by laying the end of a rope on top of and across the standing part.",
+  "earlier": "form: bight",
+  "blind": "form: bight || lay: end @top @part",
+  "blind_confidence": "medium",
+  "blind_note": "instrumental gerund 'by laying' counted as a separate loop",
+  "kind": "different actions"
+ },
+ {
+  "id": "G229",
+  "domain": "craft.ropework",
+  "sentence": "To make this, pass the bight of your rope over the end and standing part, then, with a bight in each hand, take three twists from you, then bring the two bights side by side and throw over the hook (Fig. 44).",
+  "earlier": "pass: bight || take: twist ; amt 3 || bring: bight ; amt 2 || throw: @hook",
+  "blind": "pass: bight @end @part || take: twist ; amt 3 || bring: bight ; exit implied \"side by side\" || throw: @hook",
+  "blind_confidence": "medium",
+  "blind_note": "bare 'throw over the hook' with no object; 'with a bight in each hand' as manner",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G230",
+  "domain": "craft.ropework",
+  "sentence": "Now pull all ends tight and work the bights up smooth and snug; cut off ends and the knot is complete.",
+  "earlier": "pull: end ; mod 🙌,🫶🧠🗯 ; exit implied \"tight\" || work: bight ; mod 🙌,🫶🧠🗯 ; exit implied \"smooth and snug\" || cut: end",
+  "blind": "pull: end ; exit implied \"tight\" || work: bight ; exit implied \"smooth and snug\" || cut: end",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G231",
+  "domain": "craft.ropework",
+  "sentence": "Repeat the operation on the other side, draw all ends taut, and taper and tuck the ends.",
+  "earlier": "repeat: operation @side || draw: end ; mod 🙌,🫶🧠🗯 ; exit implied \"taut\" || taper: end || tuck: end",
+  "blind": "repeat: operation @side || draw: end ; exit implied \"taut\" || taper: end || tuck: end",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G232",
+  "domain": "craft.ropework",
+  "sentence": "The gaff-topsail bend is formed by passing two turns around the yard and coming up on a third turn over both the first two turns; over its own part and one turn; then stick the end under the first turn.",
+  "earlier": "stick: end @turn",
+  "blind": "pass: turn @yard ; amt 2 || come: @turn || stick: end @turn",
+  "blind_confidence": "low",
+  "blind_note": "descriptive 'is formed by passing...' mixed with imperative 'stick'; gerunds kept as steps",
+  "kind": "different actions"
+ },
+ {
+  "id": "G233",
+  "domain": "craft.ropework",
+  "sentence": "This is particularly well adapted to heavy rope or where a shortening must be made quickly.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G234",
+  "domain": "craft.ropework",
+  "sentence": "Take off the two central strands, F and G, and lay them into the grooves, D, E, until they meet B and C, and be sure and keep them tightly twisted while so doing.",
+  "earlier": "take: strand ; amt 2 || lay: @groove ; exit explicit \"until they meet B and C\"",
+  "blind": "take: strand || lay: strand @groove ; exit explicit \"until they meet B and C\" || keep: strand ; exit implied \"tightly twisted\"",
+  "blind_confidence": "medium",
+  "blind_note": "'be sure and keep' kept as a loop; pronoun 'them' resolved to strand",
+  "kind": "different actions"
+ },
+ {
+  "id": "G235",
+  "domain": "craft.ropework",
+  "sentence": "To make a square knot, take the ends of the rope and pass the left end over and under the right end, then the right over and under the left.",
+  "earlier": "take: end || pass: end",
+  "blind": "take: end || pass: end @end || pass: right @left",
+  "blind_confidence": "medium",
+  "blind_note": "elliptical second pass ('the right over and under the left') heads literal",
+  "kind": "different actions"
+ },
+ {
+  "id": "G236",
+  "domain": "craft.ropework",
+  "sentence": "Pass two turns of the line around the rod, A, Fig. 135, from left to right, and pass the upper bight down through the lower and reeve the upper end down through it, as at B.",
+  "earlier": "pass: turn @rod ; amt 2 || pass: bight || reeve: end",
+  "blind": "pass: turn @rod ; amt 2 || pass: bight @lower || reeve: end @it",
+  "blind_confidence": "medium",
+  "blind_note": "elided noun 'the lower' kept as head",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G237",
+  "domain": "craft.ropework",
+  "sentence": "Whip the piece of rope in which eye is to be formed and unravel and open out the strands as at D.",
+  "earlier": "whip: piece || unravel: strand || open: strand",
+  "blind": "whip: piece || unravel: strand || open: strand",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G238",
+  "domain": "craft.ropework",
+  "sentence": "Then fold the next strand over A (see B, Fig. 111), and then, while holding these in place with thumb and finger, pass the strand C over strand B, and through the bight of A as shown in the illustration.",
+  "earlier": "fold: strand || pass: strand @bight",
+  "blind": "fold: strand @A || pass: strand @strand @bight",
+  "blind_confidence": "medium",
+  "blind_note": "'while holding these in place' treated as concurrent, not a loop",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G239",
+  "domain": "craft.ropework",
+  "sentence": "Next open up the strands of the other rope, below the seizing, and pass the strands of the first rope through as before, 3 A, B.",
+  "earlier": "open: strand || pass: strand",
+  "blind": "open: strand @seizing || pass: strand",
+  "blind_confidence": "medium",
+  "blind_note": "'below the seizing' treated as locative",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G240",
+  "domain": "craft.ropework",
+  "sentence": "Then take strands H and J, cut out half the yarns in each, make an overhand knot in them and tuck the ends under the next lays as in a short splice.",
+  "earlier": "take: strand || cut: yarn ; amt 1/2 || make: knot || tuck: end @lay",
+  "blind": "take: strand || cut: yarn ; amt half || make: knot @them || tuck: end @lay",
+  "blind_confidence": "medium",
+  "blind_note": "'in them' locative kept as pronoun",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G241",
+  "domain": "craft.ropework",
+  "sentence": "Make the first loop of the rope secure by a twist of the rope and then pass the loose end through the preceding loop, to right and left alternately, until the knot is complete.",
+  "earlier": "make: loop || pass: end @loop ; exit explicit \"until the knot is complete\"",
+  "blind": "make: loop ; exit implied \"secure\" || pass: end @loop ; exit explicit \"until the knot is complete\"",
+  "blind_confidence": "medium",
+  "blind_note": "'make X secure' read as result-state exit",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G242",
+  "domain": "craft.ropework",
+  "sentence": "Now finish and secure the ends by making overhand knots, pass the ends underneath the nearest strands and trim ends off close (Fig. 86).",
+  "earlier": "finish: end || secure: end || pass: end @strand || trim: end",
+  "blind": "finish: end || secure: end || make: knot || pass: end @strand || trim: end",
+  "blind_confidence": "medium",
+  "blind_note": "'by making overhand knots' counted as its own loop; finish/secure may be one loop",
+  "kind": "different actions"
+ },
+ {
+  "id": "G243",
+  "domain": "craft.ropework",
+  "sentence": "To make these, pass the end around the post, ring, or other object, then over and around the standing part between the post and itself, then under and around the standing part and between its own loop and the first one formed.",
+  "earlier": "pass: end @post",
+  "blind": "pass: end @post @ring @object || pass: end @part @post @itself || pass: end @part @loop @one",
+  "blind_confidence": "medium",
+  "blind_note": "elliptical continuations treated as separate pass loops",
+  "kind": "different actions"
+ },
+ {
+  "id": "G244",
+  "domain": "craft.ropework",
+  "sentence": "Two half-hitches, either around a post or timber or around the standing part of the rope, make an ideal and quickly tied fastening (Figs. 34 and 35).",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G245",
+  "domain": "craft.ropework",
+  "sentence": "Comb out the rest of the yarn with a knife, leaving a few to lay back upon the rope.",
+  "earlier": "comb: yarn, knife",
+  "blind": "comb: rest, knife",
+  "blind_confidence": "medium",
+  "blind_note": "head 'rest' vs 'yarn'; knife included as tool",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G246",
+  "domain": "craft.ropework",
+  "sentence": "If an extra-neat splice is desired the strands should be gradually tapered as you proceed, and in this way a splice but little larger than the original diameter of the rope will result.",
+  "earlier": "taper: strand ; actor passive",
+  "blind": "taper: strand ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "conditional procedural modal passive",
+  "kind": "agree"
+ },
+ {
+  "id": "G247",
+  "domain": "craft.ropework",
+  "sentence": "Then halve the strands and tuck again, as in making a short splice, until the result appears as in Fig. 113.",
+  "earlier": "halve: strand || tuck: ; mod 🙌,👀 ; exit explicit \"until the result appears as in Fig. 113\"",
+  "blind": "halve: strand || tuck ; exit explicit \"until the result appears as in Fig. 113\"",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G248",
+  "domain": "craft.ropework",
+  "sentence": "In joining gut lines the knot should be left slightly open and the space between wrapped with silk.",
+  "earlier": "leave: knot ; actor passive || wrap: space ; actor passive",
+  "blind": "leave: knot ; exit implied \"slightly open\" ; actor passive || wrap: space, silk ; actor passive",
+  "blind_confidence": "medium",
+  "blind_note": "procedural modal passive; gapped 'should be' for wrap",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G249",
+  "domain": "craft.ropework",
+  "sentence": "Hold the rope in your left hand and fold one strand over and away from you, as shown in A, Fig. 111.",
+  "earlier": "hold: rope @hand || fold: strand ; amt 1",
+  "blind": "hold: rope @hand || fold: strand",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G250",
+  "domain": "craft.ropework",
+  "sentence": "Pass A back through the bight, under, then over, then under, as shown in B, then over and down through the bight, as shown in C and D, and draw taut, as in E.",
+  "earlier": "pass: a @bight || draw: ; mod 🙌,🫶🧠🗯 ; exit implied \"taut\"",
+  "blind": "pass: A @bight || pass: A @bight || draw ; exit implied \"taut\"",
+  "blind_confidence": "medium",
+  "blind_note": "split of 'then over and down through the bight' into a second pass",
+  "kind": "different actions"
+ },
+ {
+  "id": "G251",
+  "domain": "craft.ropework",
+  "sentence": "After a little practice you can tie this knot almost instantly and by merely throwing a couple of turns around a post, two half-hitches may be formed instantly.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "medium",
+  "blind_note": "descriptive 'you can tie'/'may be formed', not instruction",
+  "kind": "agree"
+ },
+ {
+  "id": "G252",
+  "domain": "craft.ropework",
+  "sentence": "Take the end of a rope and unlay one strand; place the two remaining strands back alongside of the standing part (Fig. 92).",
+  "earlier": "take: end || unlay: strand ; amt 1 || place: strand ; amt 2",
+  "blind": "take: end || unlay: strand ; amt 1 || place: strand @part ; amt 2",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G253",
+  "domain": "craft.ropework",
+  "sentence": "Turn the upper bight again through the lower one and pass the end over what is now the upper bight and between it and the lower, C, Fig. 135.",
+  "earlier": "turn: bight || pass: end",
+  "blind": "turn: bight @one || pass: end @bight @lower",
+  "blind_confidence": "medium",
+  "blind_note": "locative heads for 'what is now the upper bight' / 'the lower'",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G254",
+  "domain": "craft.ropework",
+  "sentence": "Finally stretch the rope tight, pull and pound and roll the splice until smooth and round, and trim off all loose ends close to the rope.",
+  "earlier": "stretch: rope ; mod 🙌,🫶🧠🗯 ; exit implied \"tight\" || pull: || pound: || roll: splice ; mod 🙌,🫶🧠🗯 ; exit explicit \"until smooth and round\" || trim: end",
+  "blind": "stretch: rope ; exit implied \"tight\" || pull: splice ; exit explicit \"until smooth and round\" || pound: splice ; exit explicit \"until smooth and round\" || roll: splice ; exit explicit \"until smooth and round\" || trim: end @rope",
+  "blind_confidence": "medium",
+  "blind_note": "shared 'until' assigned to all three verbs",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G255",
+  "domain": "craft.ropework",
+  "sentence": "Then pass the bight up again and run the end over the lower bight and up between it and the upper bight.",
+  "earlier": "pass: bight || run: end @bight",
+  "blind": "pass: bight || run: end @bight @it",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G256",
+  "domain": "craft.ropework",
+  "sentence": "Form a loop in the other broken end, slip the free end of the lanyard through this and around another toggle or pin and haul taut; then fasten by half-hitches around standing part (A, Fig. 100), or by seizing (B, Fig. 100).",
+  "earlier": "form: loop @end || slip: end || haul: ; mod 🙌,🫶🧠🗯 ; exit implied \"taut\" || fasten:",
+  "blind": "form: loop @end || slip: end @this @toggle @pin || haul ; exit implied \"taut\" || fasten",
+  "blind_confidence": "medium",
+  "blind_note": "'by half-hitches around standing part' treated as manner, not locative",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G257",
+  "domain": "craft.ropework",
+  "sentence": "Twist Braids and Braiding Leather.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G258",
+  "domain": "craft.ropework",
+  "sentence": "Take out about two-thirds of the yarns and twist each in two.",
+  "earlier": "take: yarn ; amt 2/3 || twist:",
+  "blind": "take: yarn ; amt two-thirds || twist: each ; exit implied \"in two\"",
+  "blind_confidence": "medium",
+  "blind_note": "'in two' as result-state exit; amount format",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G259",
+  "domain": "craft.ropework",
+  "sentence": "Pass a belaying-pin or similar toggle through an eye or loop in one end of a rope and pass this through a loop or eye in the broken rope end.",
+  "earlier": "pass: pin, toggle @eye || pass: @loop",
+  "blind": "pass: pin, toggle @eye @loop || pass: this @loop @eye",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G260",
+  "domain": "craft.ropework",
+  "sentence": "Now place the two ends of the ropes together as shown at B, B.",
+  "earlier": "place: end ; amt 2",
+  "blind": "place: end ; exit implied \"together\"",
+  "blind_confidence": "medium",
+  "blind_note": "'together' as result state",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G261",
+  "domain": "craft.ropework",
+  "sentence": "Then continue twisting the free end between the turns already made until the three-strand ring is complete (Fig. 85).",
+  "earlier": "twist: end ; exit explicit \"until the three-strand ring is complete\"",
+  "blind": "twist: end @turn ; exit explicit \"until the three-strand ring is complete\"",
+  "blind_confidence": "medium",
+  "blind_note": "'continue twisting' lemma twist vs continue",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G262",
+  "domain": "craft.ropework",
+  "sentence": "In making this knot bring C downward and across the standing part; then bring A over C and around standing part and finally bring B over A and up through bight of C, Fig. 115.",
+  "earlier": "bring: c || bring: a || bring: b",
+  "blind": "bring: C @part || bring: A @C @part || bring: B @A @bight",
+  "blind_confidence": "medium",
+  "blind_note": "letter objects; 'In making this knot' framing",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G263",
+  "domain": "craft.ropework",
+  "sentence": "Then divide the strands, taper them down, and whip the whole with yarn or marline (Fig. 94).",
+  "earlier": "divide: strand || taper: || whip: whole, yarn, marline",
+  "blind": "divide: strand || taper: strand || whip: whole, yarn, marline",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "same actions, details differ"
+ },
+ {
+  "id": "G264",
+  "domain": "craft.ropework",
+  "sentence": "Deadeyes",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G265",
+  "domain": "craft.ropework",
+  "sentence": "Do the same with strands B, C and F, G; dividing, knotting, and sticking the divided strands in the same way.",
+  "earlier": "-",
+  "blind": "do: strand",
+  "blind_confidence": "low",
+  "blind_note": "'do the same with' as one loop; trailing participles not split",
+  "kind": "loop vs no loop"
+ },
+ {
+  "id": "G266",
+  "domain": "craft.ropework",
+  "sentence": "LASHINGS, SEIZINGS, SPLICES, ETC.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G267",
+  "domain": "craft.ropework",
+  "sentence": "To make a Turk's Head, have a smooth, round stick, or other object, and some closely twisted or braided small line.",
+  "earlier": "-",
+  "blind": "have: stick, object, line",
+  "blind_confidence": "medium",
+  "blind_note": "'have' equipment step counted as instructed loop",
+  "kind": "loop vs no loop"
+ },
+ {
+  "id": "G268",
+  "domain": "craft.ropework",
+  "sentence": "A similar method may be used with loops instead of deadeyes (Fig. 99).",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G269",
+  "domain": "craft.ropework",
+  "sentence": "This makes a splendid finish for the ends of flagpoles, stanchions, etc.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G270",
+  "domain": "craft.ropework",
+  "sentence": "NOOSES, LOOPS AND MOORING KNOTS",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G271",
+  "domain": "craft.ropework",
+  "sentence": "Gut lines",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G272",
+  "domain": "craft.ropework",
+  "sentence": "Fisherman's knot",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G273",
+  "domain": "craft.ropework",
+  "sentence": "Clove hitch",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G274",
+  "domain": "craft.ropework",
+  "sentence": "Short Splices.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G275",
+  "domain": "craft.ropework",
+  "sentence": "Introduction",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G276",
+  "domain": "craft.ropework",
+  "sentence": "Another ring sometimes used is illustrated in Fig. 96, and is easily and quickly made by lashing the two ends of a short rope to the standing part of another.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G277",
+  "domain": "craft.ropework",
+  "sentence": "Magnus hitch",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G278",
+  "domain": "craft.ropework",
+  "sentence": "Bow-line on bight",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G279",
+  "domain": "craft.ropework",
+  "sentence": "The simplest form of shortening, shown in Fig. 67, is a variation of the common and simple overhand knot already described and illustrated.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G280",
+  "domain": "craft.ropework",
+  "sentence": "CHAPTER VII",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G281",
+  "domain": "craft.ropework",
+  "sentence": "Manrope knot",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G282",
+  "domain": "craft.ropework",
+  "sentence": "The ropes will now appear as in Fig. 106, D.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G283",
+  "domain": "craft.ropework",
+  "sentence": "Every now and then a temporary halter is needed for a horse, and in Fig. 149 such a halter is shown.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G284",
+  "domain": "craft.ropework",
+  "sentence": "Corrected spellings 'casualities' to 'casualties' 'Midshipmen's hitch' to 'Midshipman's hitch' Illustration for Timber Hitch is Fig. 38, not Fig. 32 There is no Fig. 134.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G285",
+  "domain": "craft.ropework",
+  "sentence": "Gunners' knot",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G286",
+  "domain": "craft.ropework",
+  "sentence": "Slip knots",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G287",
+  "domain": "craft.ropework",
+  "sentence": "Wharf tie",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G288",
+  "domain": "craft.ropework",
+  "sentence": "Loops and Loop Knots.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G289",
+  "domain": "craft.ropework",
+  "sentence": "Twist braid",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G290",
+  "domain": "craft.ropework",
+  "sentence": "Handspike",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G291",
+  "domain": "craft.ropework",
+  "sentence": "Selvagee Straps and Selvagee Boards.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G292",
+  "domain": "craft.ropework",
+  "sentence": "If properly done a pointed rope is very handsome and appears as in B, Fig. 103.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G293",
+  "domain": "craft.ropework",
+  "sentence": "Cleat and Wharf Ties.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G294",
+  "domain": "craft.ropework",
+  "sentence": "CHAPTER IV",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G295",
+  "domain": "craft.ropework",
+  "sentence": "Waterman's knot",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G296",
+  "domain": "craft.ropework",
+  "sentence": "Wall crowned",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G297",
+  "domain": "craft.ropework",
+  "sentence": "Roughly, the strength of ropes may be calculated by multiplying the circumference of the rope in inches by itself and the fifth part of the product will be the number of tons the rope will sustain.",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "medium",
+  "blind_note": "descriptive 'may be calculated by multiplying'",
+  "kind": "agree"
+ },
+ {
+  "id": "G298",
+  "domain": "craft.ropework",
+  "sentence": "To untie, merely pull on the free end.",
+  "earlier": "pull: end",
+  "blind": "pull: end",
+  "blind_confidence": "medium",
+  "blind_note": "'pull on the free end' object vs PP",
+  "kind": "agree"
+ },
+ {
+  "id": "G299",
+  "domain": "craft.ropework",
+  "sentence": "Running bow-line",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ },
+ {
+  "id": "G300",
+  "domain": "craft.ropework",
+  "sentence": "Running knot",
+  "earlier": "-",
+  "blind": "-",
+  "blind_confidence": "high",
+  "blind_note": "",
+  "kind": "agree"
+ }
+]
